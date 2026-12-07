@@ -1,0 +1,16 @@
+{
+  "format": "wheel", "duration": 12, "bpm": 120,
+  "footer": "Info as of 7 Dec 2026 · Guide only · Not sponsored",
+  "strap": "FRI 11 – SAT 12 DEC · 8 PARTIES IN SG",
+  "lines": [[0,2.2,["STOP THE","*WHEEL.*"]],[2.2,6,["SCREENSHOT","*NOW.*"]],[6,9.5,["THAT'S YOUR","*WEEKEND.*"]],[9.5,12,["COMMENT WHAT","*YOU GOT.*"]]],
+  "segments": [
+    {"short":"AOKI","day":"FRI 11","name":"STEVE AOKI","det":"Marquee · EDM · 18+"},
+    {"short":"MONIQUE","day":"FRI 11","name":"MISS MONIQUE","det":"Zouk · Melodic house"},
+    {"short":"REWIND '16","day":"FRI 11","name":"REWIND 2016","det":"Hard Rock Cafe · 2016 hits · 18+"},
+    {"short":"PHUTURE","day":"FRI 11","name":"PHUTURE PRESENTS","det":"Zouk Phuture · Hip-hop & R&B"},
+    {"short":"SOFI TUKKER","day":"SAT 12","name":"SOFI TUKKER","det":"Marquee · House · 18+"},
+    {"short":"LEONA","day":"SAT 12","name":"LEONA JACEWSKA","det":"Exit Reality · Synthwave, EBM · 21+"},
+    {"short":"MAMBO","day":"SAT 12","name":"MAMBO JAMBO","det":"Zouk · Retro hits"},
+    {"short":"SLIME","day":"SAT 12","name":"SLIME","det":"Zouk Phuture · Hip-hop & R&B"}
+  ]
+}

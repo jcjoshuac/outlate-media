@@ -1,0 +1,15 @@
+# Out Late Reel learnings log
+
+One row per published Reel. Fill metrics 3 and 7 days after posting (Buffer `get_post` with `includeMetrics`).
+"vs benchmark" compares our views ÷ followers with BENCHMARKS.md ratios for the same format.
+
+| Posted (SGT) | Reel | Format | Length | Hook (frame 1) | Views d3 / d7 | Reach | Likes | Comments | Shares | Saves | Followers before → after | vs benchmark | Learning → change next time |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Thu 10 Dec 8:00pm | Stop the wheel (8 parties, 11–12 Dec) | wheel | 12s loop | "STOP THE WHEEL." + spinning wheel | | | | | | | | | |
+| (pending approval) | This or that: SG night out | thisorthat | 15.5s | "THIS OR THAT?" + Table vs Dance floor cards | | | | | | | | | |
+
+## Running rules (update as evidence comes in)
+- Hook text on frame 1 at full opacity; something moving by 0.5s. (from research, 7 Dec 2026)
+- Change on-screen state every 2–3s. (from research)
+- End with one ask that produces comments: answers, picks or tags. (from benchmarks: identity questions)
+- Test one variable at a time between Reels of the same format (hook wording, length, BPM) and note which changed.

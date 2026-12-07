@@ -1,0 +1,17 @@
+{
+  "format": "thisorthat", "duration": 15.5, "bpm": 124,
+  "footer": "18+ · Not sponsored",
+  "hook": ["THIS OR", "*THAT?*"], "hook_sub": "SG NIGHT OUT EDITION · 2 SECONDS EACH",
+  "strap": "PICK ONE. FAST.",
+  "pairs": [
+    ["TABLE", "DANCE FLOOR", "Sit, chill, people-watch", "Front row till close"],
+    ["BIG ROOM", "UNDERGROUND", "Drops, confetti, hands up", "Dark room, long blends"],
+    ["THROWBACKS", "NEW MUSIC", "Every word, every chorus", "Tracks you Shazam"],
+    ["FRIDAY", "SATURDAY", "Start the weekend loud", "The big night out"],
+    ["IN BY 11PM", "IN AFTER 1AM", "Beat the queue", "Peak time only"],
+    ["SUPPER AFTER", "STRAIGHT HOME", "Prata at 4am", "Bed is calling"]
+  ],
+  "outro": ["COMMENT", "*YOUR ANSWERS.*"],
+  "outro_sub": "Drop your six picks like AABBAB, then tag the friend who'd pick the opposite.",
+  "preview_times": [0.1, 1.0, 1.75, 2.7, 9.2, 14.5]
+}

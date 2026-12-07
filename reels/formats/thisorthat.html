@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css"></head>
+<body style="margin:0;background:#141414"><canvas id="c" width="1080" height="1920" style="display:block"></canvas>
+<script src="brand.js"></script>
+<script>
+// FORMAT: "This or that" — rapid-fire A/B picks with a shrinking timer; viewers comment their answers (A/B string) and tag friends.
+// Benchmark: Marquee 'HOT TAKES: table person or dance floor person?' (216K views on 78.6K followers, Mar 2026).
+// CFG: hook [l1,l2], hook_sub, pairs [[A,B,subA?,subB?]], per (seconds per pair), outro [l1,l2], outro_sub, footer
+const HOOK = CFG.hook_dur || 1.6, PER = CFG.per || 2, P = CFG.pairs, OUT0 = HOOK + P.length*PER;
+function card(Y, label, sub, col, fg, slide, tag){
+  const X = 80 + slide; rrect(X, Y, 920, 300, 28); x.fillStyle=col; x.fill();
+  txt(tag, X+40, Y+70, '700 34px Plex', fg);
+  const f = fit(label, 104, 840, 'AB'); txt(label, X+40, Y+(sub?185:205), `${f}px AB`, fg);
+  if (sub) txt(sub, X+40, Y+250, '600 34px Archivo', fg);
+}
+function draw(t){
+  bg(t, 1120); header();
+  if (t < HOOK){
+    bigTitle(CFG.hook, 1, 600, 150, 150);
+    txt(CFG.hook_sub, 80, 880, '700 34px Plex', C.orange);
+    // teaser of first pair already moving, so frame 1 isn't static
+    const p = P[0];
+    card(940, p[0], '', C.lime, C.carbon, -40*pulseAt(t), 'A');
+    card(1260, p[1], '', C.bone, C.carbon, 40*pulseAt(t), 'B'); return;
+  }
+  if (t >= OUT0){
+    const lt=t-OUT0; bigTitle(CFG.outro, lt, 700, 130, 136);
+    const lines = wrap(CFG.outro_sub, 900, '600 44px Archivo');
+    lines.forEach((l,i)=>txt(l, 80, 980+i*58, '600 44px Archivo', C.soft));
+    txt('FOLLOW @OUTLATE.SG', 80, 980+lines.length*58+70, '700 34px Plex', C.lime);
+    return;
+  }
+  const i = Math.floor((t-HOOK)/PER), lt = (t-HOOK) - i*PER, p = P[i];
+  // top strap + counter
+  txt(CFG.strap || 'THIS OR THAT?', 80, 470, '76px AB', C.bone);
+  txt(`${i+1} / ${P.length}`, 1000, 470, '700 34px Plex', C.lime, 'right');
+  // timer bar
+  const rem = 1 - lt/PER; x.fillStyle=C.line; x.fillRect(80, 510, 920, 14); x.fillStyle = rem<0.3 ? C.orange : C.lime; x.fillRect(80, 510, 920*rem, 14);
+  const sA = -1100*(1-ease(lt/0.22)), sB = 1100*(1-ease((lt-0.06)/0.22));
+  card(600, p[0], p[2]||'', C.lime, C.carbon, sA, 'A');
+  card(1000, p[1], p[3]||'', C.bone, C.carbon, sB, 'B');
+  // VS badge with beat pulse
+  const vs = ease((lt-0.15)/0.15)*(1+0.12*pulseAt(t));
+  x.save(); x.translate(540, 950); x.scale(vs, vs);
+  x.beginPath(); x.arc(0,0,66,0,2*Math.PI); x.fillStyle=C.orange; x.fill(); x.lineWidth=10; x.strokeStyle=C.carbon; x.stroke();
+  txt('VS', 0, 16, '46px AB', C.carbon, 'center'); x.restore();
+  txt('Comment your A/B answers ↓', 80, 1420, '600 36px Archivo', C.muted);
+}
+function events(){ const e=[{t:0,kind:'hit'}]; P.forEach((_,i)=>{ const s=HOOK+i*PER; e.push({t:s,kind:'whoosh'},{t:s+0.15,kind:'pop'}); }); e.push({t:OUT0,kind:'hit'}); return e; }
+window.ready = fontsReady().then(()=>{ draw(0); return true; });
+</script></body></html>

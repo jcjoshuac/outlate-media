@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css"></head>
+<body style="margin:0;background:#141414"><canvas id="c" width="1080" height="1920" style="display:block"></canvas>
+<script src="brand.js"></script>
+<script>
+// FORMAT: "Stop the wheel" — a seamless 12s loop; viewers screenshot to 'pick' their night, then comment it.
+// CFG: segments [{short, day, name, det}] (6–10), lines [[from,to,[l1,l2]]], strap, footer, duration
+const SEG = CFG.segments, N = SEG.length, SA = 2*Math.PI/N, DUR = CFG.duration || 12;
+const BASE = Math.PI, AMP = 0.86*Math.PI;   // 6 turns in 12s, fast-slow-fast, loops cleanly
+function ang(t){ return BASE*t + AMP*(6/(2*Math.PI))*Math.sin(2*Math.PI*t/6); }
+function underPointer(t){ const rel=((-ang(t))%(2*Math.PI)+2*Math.PI)%(2*Math.PI); return Math.floor(rel/SA)%N; }
+const LINES = CFG.lines;
+function title(t){ for (const [a,b,l] of LINES) if (t>=a && t<b) return [l, t-a, a]; return [LINES[0][2], t, 0]; }
+function draw(t){
+  bg(t); header();
+  const [lines, lt, from] = title(t); bigTitle(lines, from===0 ? 1 : lt);
+  txt(CFG.strap, 80, 690, '700 30px Plex', C.orange);
+  const k = underPointer(t), s = SEG[k];
+  x.fillStyle=C.lime; x.fillRect(80,722,920,150);
+  txt(s.day, 112, 772, '700 30px Plex', C.carbon);
+  const nf=fit(s.name,64,640,'AB'); txt(s.name, 250, 784, `${nf}px AB`, C.carbon);
+  txt(s.det, 112, 846, '600 32px Archivo', C.carbon);
+  const a=ang(t), R=300, cx=540, cy=1240;
+  x.save(); x.translate(cx,cy); x.rotate(a-Math.PI/2);
+  for (let i=0;i<N;i++){ const on=i===k;
+    x.beginPath(); x.moveTo(0,0); x.arc(0,0,R,i*SA,(i+1)*SA); x.closePath();
+    x.fillStyle = on?C.lime:(i%2?C.seg1:C.seg2); x.fill(); x.strokeStyle=C.carbon; x.lineWidth=6; x.stroke();
+    x.save(); x.rotate(i*SA+SA/2); x.textAlign='right';
+    let lf=30; x.font=`800 ${lf}px Archivo`; while (x.measureText(SEG[i].short).width>R-110 && lf>18){ lf-=2; x.font=`800 ${lf}px Archivo`; }
+    x.fillStyle=on?C.carbon:C.bone; x.fillText(SEG[i].short, R-26, 10); x.restore(); }
+  x.restore();
+  x.lineWidth=8; x.strokeStyle=C.lime; x.beginPath(); x.arc(cx,cy,R+4,0,2*Math.PI); x.stroke();
+  x.fillStyle=C.carbon; x.beginPath(); x.arc(cx,cy,64,0,2*Math.PI); x.fill(); x.strokeStyle=C.orange; x.lineWidth=6; x.stroke();
+  txt('OUT', cx, cy-4, '26px AB', C.bone, 'center'); txt('LATE', cx, cy+26, '26px AB', C.lime, 'center');
+  const ps=1+0.18*pulseAt(t); x.save(); x.translate(cx, cy-R-12); x.scale(ps,ps);
+  x.fillStyle=C.orange; x.beginPath(); x.moveTo(-30,-42); x.lineTo(30,-42); x.lineTo(0,16); x.closePath(); x.fill(); x.restore();
+}
+function events(){ const out=[]; let prev=Math.floor(ang(0)/SA);
+  for (let i=1;i<=DUR*1000;i++){ const t=i/1000, c=Math.floor(ang(t)/SA); if (c!==prev){ out.push({t, kind:'tick'}); prev=c; } } return out; }
+window.ready = fontsReady().then(()=>{ draw(0); return true; });
+</script></body></html>
