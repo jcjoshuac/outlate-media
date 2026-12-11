@@ -5,9 +5,19 @@ One row per published Reel. Fill metrics 3 and 7 days after posting (Buffer `get
 
 | Posted (SGT) | Reel | Format | Length | Hook (frame 1) | Views d3 / d7 | Reach | Likes | Comments | Shares | Saves | Followers before → after | vs benchmark | Learning → change next time |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Thu 10 Dec 8:00pm | Stop the wheel (8 parties, 11–12 Dec) | wheel | 12s loop | "STOP THE WHEEL." + spinning wheel | | | | | | | | | |
+| Thu 10 Dec 8:00pm | Stop the wheel (8 parties, 11–12 Dec) | wheel | 12s loop | "STOP THE WHEEL." + spinning wheel | 23 views at ~3h (avg watch 6.0s of 12s) | | | | | | | | |
 | Tue 15 Dec 6:30pm | This or that: SG night out | thisorthat | 15.5s | "THIS OR THAT?" + Table vs Dance floor cards | | | | | | | | | |
 | Tue 22 Dec 7:00pm | Every SG night out has these 5 people (AI video, Dream Render, recut by us) | ai-characters | 20.5s | "EVERY SG NIGHT OUT HAS THESE 5 PEOPLE" over group shot | | | | | | | | | |
+
+## Reels vs carousels (11 Dec 2026, Buffer metrics)
+| Post | Type | Reach | Views | Shares | Likes | Measured after |
+|---|---|---|---|---|---|---|
+| December's big nights (2 Dec) | carousel | 15 | 28 | 0 | 2 | 8 days |
+| This weekend 4–5 Dec (3 Dec) | carousel | 10 | 28 | 0 | 0 | 7 days |
+| Exit Reality spotlight (6 Dec) | carousel | 12 | 29 | 0 | 0 | 4 days |
+| Marquee spotlight (8 Dec) | carousel | 8 | 31 | 0 | 0 | 2 days |
+| Stop the wheel (10 Dec) | Reel | 15 | 23 | 1 | 0 | ~3 hours |
+Read: the first Reel matched the best carousel's reach in ~3 hours and earned the account's first share. One Reel, tiny numbers: directional, not proof. Decision: move to 3 Reels + 1 carousel a week; re-check after 4 Reels.
 
 ## Running rules (update as evidence comes in)
 - Hook text on frame 1 at full opacity; something moving by 0.5s. (from research, 7 Dec 2026)

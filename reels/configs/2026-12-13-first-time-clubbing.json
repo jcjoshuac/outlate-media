@@ -1,0 +1,15 @@
+{
+  "format": "tips", "duration": 16.3, "bpm": 120,
+  "footer": "Info as of 7 Dec 2026 · Guide only · Not sponsored",
+  "hook": ["FIRST TIME", "*CLUBBING IN SG?*"], "hook_sub": "SAVE THIS BEFORE YOU GO OUT",
+  "strap": "FIRST TIME CLUBBING IN SG",
+  "per": 3.0,
+  "tips": [
+    {"head": "BRING REAL ID", "body": "Physical NRIC, the Singpass app or a physical passport. Photos of ID don't count at Zouk."},
+    {"head": "CHECK THE AGE", "body": "Marquee is 18+, and some nights elsewhere are 21+. Check each event listing."},
+    {"head": "DRESS THE PART", "body": "Marquee: smart casual, no shorts, singlets or sandals. Zouk & Phuture: covered shoes."},
+    {"head": "GO EARLY", "body": "At Marquee, ticket holders should arrive before 11:30pm. No re-entry before 3am."}
+  ],
+  "outro": ["SAVE IT.", "*SEND IT.*"], "outro_sub": "Tag the friend who's never been out. Rules can change, so check the venue's own page first.",
+  "preview_times": [0.1, 3.0, 5.8, 8.6, 11.6, 15.6]
+}
