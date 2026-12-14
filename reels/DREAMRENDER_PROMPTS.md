@@ -18,6 +18,7 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Hook: "POV: YOU SAID YOU'D LEAVE AT 1AM"
 - Beats: 11:00PM "leaving at 1, promise" · 12:30AM dance floor · 1:00AM "one more song" · 2:00AM the DJ drops the one song · 3:30AM supper · 4:00AM "same time next week?"
 - End: "TAG THE FRIEND WHO ALWAYS SAYS 'ONE MORE SONG'"
+- Outcome: 15s, 2s shots, face in frame 1 (lessons from #1 worked). Dropped the 12:30AM beat. Audio again quiet (-25 dB, raised to -16). Baked-in text sat outside IG safe zones (hook box near the top, 1AM box at the bottom), so we zoomed the 1AM shot 1.2x to lift it. Scheduled Tue 29 Dec 7:30pm, marked AI-generated.
 - Result: (fill after posting)
 
 ## Idea bank (unused; strike through when used)
@@ -31,6 +32,8 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Night out in SG, but every scene is a different decade (70s disco to 2020s)
 
 ## Rules every prompt must follow
+- Keep all on-screen text between 15% and 75% of the frame height (Instagram covers the top bar and the bottom caption); say this explicitly in the prompt.
+- Ask for loud, punchy music; still normalise loudness after (Dream Render audio comes out around -25 dB).
 - 9:16, 15–25s, hook text on frame 1 with a face in shot, shots about 3s each, hard cuts on the beat, big centred text (never at the top or bottom edge).
 - Adults clearly 25+, a mixed Singapore crowd, smart-casual, warm and fun.
 - No real venues, logos, brands, celebrities or real DJs; no drinks as a focus, no smoking, nothing messy, unsafe or drunk-looking; no venue rankings.
