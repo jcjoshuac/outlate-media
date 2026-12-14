@@ -1,0 +1,15 @@
+{
+  "format": "wheel", "duration": 12, "bpm": 120,
+  "footer": "Info as of 14 Dec 2026 · Guide only · Not sponsored",
+  "strap": "FRI 18 – SAT 19 DEC · 7 PARTIES IN SG",
+  "lines": [[0,2.2,["STOP THE","*WHEEL.*"]],[2.2,6,["SCREENSHOT","*NOW.*"]],[6,9.5,["THAT'S YOUR","*WEEKEND.*"]],[9.5,12,["COMMENT WHAT","*YOU GOT.*"]]],
+  "segments": [
+    {"short":"JAMES HYPE","day":"FRI 18","name":"JAMES HYPE","det":"Marquee · House · 18+"},
+    {"short":"KASKADE","day":"FRI 18","name":"KASKADE","det":"Zouk · Progressive & vocal house"},
+    {"short":"BTS NIGHT","day":"FRI 18","name":"BTS ALL NIGHT","det":"Hard Rock Cafe · Unfiltered · 18+"},
+    {"short":"PHUTURE","day":"FRI 18","name":"PHUTURE PRESENTS","det":"Zouk Phuture · Hip-hop & R&B"},
+    {"short":"TIËSTO","day":"SAT 19","name":"TIËSTO","det":"Marquee · EDM · 18+"},
+    {"short":"ODD MOB","day":"SAT 19","name":"ODD MOB","det":"Zouk · House & tech house"},
+    {"short":"SLIME","day":"SAT 19","name":"SLIME","det":"Zouk Phuture · Hip-hop & R&B"}
+  ]
+}
