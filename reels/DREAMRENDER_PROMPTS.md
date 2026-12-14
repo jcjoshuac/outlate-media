@@ -1,0 +1,38 @@
+# Dream Render prompts log (Out Late)
+
+Every prompt given to Joshua for dreamrender.com, newest last. Never reuse a concept, hook line or character set that appears here.
+After each video posts, fill in its result from reels/LEARNINGS.md.
+
+## Used
+
+### #1 — 8 Dec 2026 — "Every SG night out has these 5 people"
+- Format: character listicle, tag-your-crew (benchmark: Marquee "table person or dance floor person?", 216K)
+- Hook: "EVERY SG NIGHT OUT HAS THESE 5 PEOPLE"
+- Characters/beats: The Planner, The Front-Row Dancer, The One Filming Everything, The Song Requester, The Supper Suggester
+- End: "WHICH ONE ARE YOU? TAG YOUR CREW"
+- Outcome: recut by us to 20.5s with our own beat; scheduled Tue 22 Dec 7pm. Learning: Dream Render's shots run ~5s each, so ask for 3s shots; it opened on backs-to-camera, so ask for a face in frame 1; its audio came out quiet.
+- Result: (fill after posting)
+
+### #2 — 14 Dec 2026 — "POV: you said you'd leave at 1am"
+- Format: POV timeline with clock timestamps (benchmark: Zouk "me: staying in / the movie:", 91.8K; TSL "POV / the things I'd do", 284K)
+- Hook: "POV: YOU SAID YOU'D LEAVE AT 1AM"
+- Beats: 11:00PM "leaving at 1, promise" · 12:30AM dance floor · 1:00AM "one more song" · 2:00AM the DJ drops the one song · 3:30AM supper · 4:00AM "same time next week?"
+- End: "TAG THE FRIEND WHO ALWAYS SAYS 'ONE MORE SONG'"
+- Result: (fill after posting)
+
+## Idea bank (unused; strike through when used)
+- Things you only hear in the club queue in SG ("got ID?", "which entrance?", "wait, covered shoes ah?")
+- How each friend replies in the group chat when someone says "out tonight?"
+- Your music taste as a night out (EDM fan vs techno head vs throwback lover vs hip-hop head)
+- The 6 stages of getting ready for a Saturday night
+- Every SG night out ends with one of these suppers (prata, McDonald's, bak kut teh, Hokkien mee)
+- Dress code check: outfits that work for a smart-casual club night (dos only, no shaming)
+- Rate the night: first time at the club vs tenth time
+- Night out in SG, but every scene is a different decade (70s disco to 2020s)
+
+## Rules every prompt must follow
+- 9:16, 15–25s, hook text on frame 1 with a face in shot, shots about 3s each, hard cuts on the beat, big centred text (never at the top or bottom edge).
+- Adults clearly 25+, a mixed Singapore crowd, smart-casual, warm and fun.
+- No real venues, logos, brands, celebrities or real DJs; no drinks as a focus, no smoking, nothing messy, unsafe or drunk-looking; no venue rankings.
+- End card asks for a tag or comment and shows @outlate.sg.
+- Posted as AI-generated (isAiGenerated true) with "AI-generated video" label and 18+ / Not sponsored.
