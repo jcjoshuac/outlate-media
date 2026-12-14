@@ -36,6 +36,6 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Ask for loud, punchy music; still normalise loudness after (Dream Render audio comes out around -25 dB).
 - 9:16, 15–25s, hook text on frame 1 with a face in shot, shots about 3s each, hard cuts on the beat, big centred text (never at the top or bottom edge).
 - Adults clearly 25+, a mixed Singapore crowd, smart-casual, warm and fun.
-- No real venues, logos, brands, celebrities or real DJs; no drinks as a focus, no smoking, nothing messy, unsafe or drunk-looking; no venue rankings.
+- No real venues, logos, brands, celebrities or real DJs; no venue rankings. Drinks and alcohol are fine shown responsibly (14 Dec 2026, Joshua); never smoking, drugs, or anything messy, unsafe or drunk-looking.
 - End card asks for a tag or comment and shows @outlate.sg.
 - Posted as AI-generated (isAiGenerated true) with "AI-generated video" label and 18+ / Not sponsored.
