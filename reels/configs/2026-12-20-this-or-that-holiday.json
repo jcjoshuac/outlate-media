@@ -1,0 +1,17 @@
+{
+  "format": "thisorthat", "duration": 15.5, "bpm": 126,
+  "footer": "18+ · Not sponsored",
+  "hook": ["THIS OR", "*THAT?*"], "hook_sub": "HOLIDAY NIGHT OUT EDITION · 2 SECONDS EACH",
+  "strap": "PICK ONE. FAST.",
+  "pairs": [
+    ["CHRISTMAS EVE", "NEW YEAR'S EVE", "Festive and cosy", "Countdown chaos"],
+    ["CLUB COUNTDOWN", "ROOFTOP COUNTDOWN", "Balloon drop", "Fireworks view"],
+    ["UGLY SWEATER", "ALL BLACK", "Full festive", "Always works"],
+    ["BIG GROUP", "SMALL CREW", "The more the merrier", "Just the core four"],
+    ["BOOK AHEAD", "DECIDE ON THE DAY", "Tickets sorted", "Vibes decide"],
+    ["SUPPER AFTER", "BRUNCH NEXT DAY", "Prata at 4am", "Recover in style"]
+  ],
+  "outro": ["COMMENT", "*YOUR ANSWERS.*"],
+  "outro_sub": "Drop your six picks like ABBAAB, then tag the friend you're spending NYE with.",
+  "preview_times": [0.1, 1.0, 2.7, 6.0, 12.0, 14.8]
+}
