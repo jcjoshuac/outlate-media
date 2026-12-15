@@ -6,10 +6,10 @@ One row per published Reel. Fill metrics 3 and 7 days after posting (Buffer `get
 | Posted (SGT) | Reel | Format | Length | Hook (frame 1) | Views d3 / d7 | Reach | Likes | Comments | Shares | Saves | Followers before → after | vs benchmark | Learning → change next time |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Thu 10 Dec 8:00pm | Stop the wheel (8 parties, 11–12 Dec) | wheel | 12s loop | "STOP THE WHEEL." + spinning wheel | 23 views at ~3h (avg watch 6.0s of 12s) | | | | | | | | |
-| Tue 22 Dec 7:00pm | First time clubbing in SG (4 tips) | tips | 16.3s | "FIRST TIME CLUBBING IN SG?" + stacked cards | | | | | | | | | |
+| Wed 16 Dec 7:00pm | First time clubbing in SG (4 tips) | tips | 16.3s | "FIRST TIME CLUBBING IN SG?" + stacked cards | | | | | | | | | |
 | Tue 15 Dec 6:30pm | This or that: SG night out | thisorthat | 15.5s | "THIS OR THAT?" + Table vs Dance floor cards | | | | | | | | | |
-| Wed 16 Dec 7:00pm | Every SG night out has these 5 people (AI video, Dream Render, recut by us) | ai-characters | 20.5s | "EVERY SG NIGHT OUT HAS THESE 5 PEOPLE" over group shot | | | | | | | | | |
-| Sun 20 Dec 7:30pm | POV: you said you'd leave at 1am (AI video, Dream Render #2) | ai-pov | 15.1s | "POV: YOU SAID YOU'D LEAVE AT 1AM" + face | | | | | | | | | |
+| Tue 22 Dec 7:00pm | Every SG night out has these 5 people (AI video, Dream Render, recut by us) | ai-characters | 20.5s | "EVERY SG NIGHT OUT HAS THESE 5 PEOPLE" over group shot | | | | | | | | | |
+| Tue 29 Dec 7:30pm | POV: you said you'd leave at 1am (AI video, Dream Render #2) | ai-pov | 15.1s | "POV: YOU SAID YOU'D LEAVE AT 1AM" + face | | | | | | | | | |
 | Thu 17 Dec 7:00pm | Stop the wheel (7 parties, 18–19 Dec) | wheel | 12s loop | "STOP THE WHEEL." + spinning wheel (2nd run of the format) | | | | | | | | | |
 
 ## Reels vs carousels (11 Dec 2026, Buffer metrics)
@@ -26,6 +26,9 @@ Read: the first Reel matched the best carousel's reach in ~3 hours and earned th
 
 ## Account growth
 - 15 Dec 2026: 6 followers, 7 posts. Joshua: too slow. Cadence raised to 4 posts every week (Reels on Tue and Thu), all 4 Buffer slots filled each week; he refills weekly.
+
+## Scheduling rule (15 Dec 2026, Joshua)
+- Dream Render videos Joshua sends are rare and valuable: they always post on Tuesday nights, one per Tuesday. All other days use Reels we make ourselves.
 
 ## Running rules (update as evidence comes in)
 - Hook text on frame 1 at full opacity; something moving by 0.5s. (from research, 7 Dec 2026)
