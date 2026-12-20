@@ -31,6 +31,16 @@ Read: the first Reel matched the best carousel's reach in ~3 hours and earned th
 ## Scheduling rule (15 Dec 2026, Joshua)
 - Dream Render videos Joshua sends are rare and valuable: they always post on Tuesday nights, one per Tuesday. All other days use Reels we make ourselves.
 
+## Post-time review (20 Dec 2026, Buffer metrics as of 19 Dec)
+| Time | Posts | Avg reach | Notes |
+|---|---|---|---|
+| 6:30pm | 2 (1 carousel, 1 Reel) | 23 | Reel 27 |
+| 7:00pm | 3 (1 carousel, 2 Reels) | 78 | Reels 117 and 105 |
+| 7:30pm | 2 carousels | 10 | |
+| 8:00pm | 1 Reel | 41 | |
+| 8:30pm | 1 carousel | 14 | |
+Read: 7pm leads, but format (Reel vs carousel) and the account warming up explain most of it; sample is tiny. Followers still 6. Default to 7pm; keep testing 6:30/8pm on Reels only.
+
 ## Running rules (update as evidence comes in)
 - Hook text on frame 1 at full opacity; something moving by 0.5s. (from research, 7 Dec 2026)
 - Change on-screen state every 2–3s. (from research)
