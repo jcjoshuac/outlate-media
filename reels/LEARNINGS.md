@@ -10,7 +10,9 @@ One row per published Reel. Fill metrics 3 and 7 days after posting (Buffer `get
 | Tue 15 Dec 6:30pm | This or that: SG night out | thisorthat | 15.5s | "THIS OR THAT?" + Table vs Dance floor cards | | | | | | | | | |
 | Sun 20 Dec 7:30pm | This or that: holiday night out edition | thisorthat | 15.5s | "THIS OR THAT?" + Christmas Eve vs NYE cards | | | | | | | | | |
 | Tue 22 Dec 7:00pm | Every SG night out has these 5 people (AI video, Dream Render, recut by us) | ai-characters | 20.5s | "EVERY SG NIGHT OUT HAS THESE 5 PEOPLE" over group shot | | | | | | | | | |
-| Tue 29 Dec 7:30pm | POV: you said you'd leave at 1am (AI video, Dream Render #2) | ai-pov | 15.1s | "POV: YOU SAID YOU'D LEAVE AT 1AM" + face | | | | | | | | | |
+| Thu 24 Dec 7:00pm | Stop the wheel (8 parties, Christmas weekend 24–26 Dec) | wheel | 12s loop | "STOP THE WHEEL." (3rd run) | | | | | | | | | |
+| Sat 26 Dec 7:00pm | NYE in SG: 4 tips | tips | 16.3s | "NYE IN SG? SAVE THIS." | | | | | | | | | |
+| Tue 29 Dec 7:00pm | POV: you said you'd leave at 1am (AI video, Dream Render #2) | ai-pov | 15.1s | "POV: YOU SAID YOU'D LEAVE AT 1AM" + face | | | | | | | | | |
 | Thu 17 Dec 7:00pm | Stop the wheel (7 parties, 18–19 Dec) | wheel | 12s loop | "STOP THE WHEEL." + spinning wheel (2nd run of the format) | | | | | | | | | |
 
 ## Reels vs carousels (11 Dec 2026, Buffer metrics)
@@ -39,7 +41,7 @@ Read: the first Reel matched the best carousel's reach in ~3 hours and earned th
 | 7:30pm | 2 carousels | 10 | |
 | 8:00pm | 1 Reel | 41 | |
 | 8:30pm | 1 carousel | 14 | |
-Read: 7pm leads, but format (Reel vs carousel) and the account warming up explain most of it; sample is tiny. Followers still 6. Default to 7pm; keep testing 6:30/8pm on Reels only.
+Read: 7pm leads, but format (Reel vs carousel) and the account warming up explain most of it; sample is tiny. Followers still 6. Joshua (20 Dec 2026): post at 7pm by default.
 
 ## Running rules (update as evidence comes in)
 - Hook text on frame 1 at full opacity; something moving by 0.5s. (from research, 7 Dec 2026)
