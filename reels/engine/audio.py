@@ -4,6 +4,8 @@ music options (all optional):
   key_roots:  bass roots in Hz, one per bar (loops)       default A minor: Am F C G
   chords:     list of [Hz, Hz, Hz] stabs, one per bar      default matches key_roots
   style:      "house" (4-on-floor, offbeat hats) | "halftime" (hip-hop feel)
+  melody:     [[midi note, start beat, length in beats], ...] played on a synth bell
+  melody_gain: bell loudness (default 0.3)
   drop_at:    seconds; filter-style build before, full kit after (0 = full from start)
 """
 import numpy as np
@@ -55,6 +57,12 @@ def make_track(path, dur, bpm, events, music):
             ch = chords[bar % len(chords)]
             stab = sum(np.sin(2 * np.pi * f * ct) + 0.3 * np.sin(4 * np.pi * f * ct) for f in ch) * np.exp(-ct / 0.08)
             add(stab, st, 0.07)
+
+    for midi, b0, ln in music.get("melody", []):
+        f = 440 * 2 ** ((midi - 69) / 12); mt = np.arange(int((ln * beat + 0.5) * SR)) / SR
+        bell = (np.sin(2 * np.pi * f * mt) * np.exp(-mt / 0.35) + 0.45 * np.sin(4 * np.pi * f * mt) * np.exp(-mt / 0.2)
+                + 0.2 * np.sin(2 * np.pi * 5.4 * f * mt) * np.exp(-mt / 0.05))
+        add(bell, b0 * beat, music.get("melody_gain", 0.3))
 
     # sound effects synced to on-screen moments
     tk = np.arange(int(0.025 * SR)) / SR; tick = np.sin(2 * np.pi * 1800 * tk) * np.exp(-tk / 0.004)

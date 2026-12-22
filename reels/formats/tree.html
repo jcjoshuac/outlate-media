@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css"></head>
+<body style="margin:0;background:#141414"><canvas id="c" width="1080" height="1920" style="display:block"></canvas>
+<script src="brand.js"></script>
+<script>
+// FORMAT: "Equaliser tree" — a Christmas tree made of level-meter bars on a DJ deck, topped with a mirror ball. Seamless loop.
+// CFG: lines [[from,to,[l1,l2]]], strap, duration (use whole bars so it loops)
+const DUR=CFG.duration, CX=540, TOP=880, ROWS=9, RH=54, TAU=Math.PI*2;
+const rnd=i=>{ const s=Math.sin(i*127.1+11.7)*43758.5453; return s-Math.floor(s); };
+const SNOW=[...Array(70)].map((_,i)=>({x:rnd(i)*1080,y:rnd(i+200)*1920,r:2+rnd(i+400)*4,n:1+Math.floor(rnd(i+600)*2),p:rnd(i+800)*TAU}));
+const phase=t=>Math.max(0,CFG.lines.findIndex(l=>t>=l[0]&&t<l[1]));
+function snow(t){ for(const s of SNOW){ const y=(s.y+s.n*1920*t/DUR)%1920, X=s.x+18*Math.sin(TAU*2*t/DUR+s.p);
+  x.globalAlpha=.4; x.fillStyle=C.bone; x.beginPath(); x.arc(X,y,s.r,0,TAU); x.fill(); } x.globalAlpha=1; }
+function rays(t,Y){ const a0=TAU*t/DUR; x.save(); x.translate(CX,Y); const p=pulseAt(t);
+  for(let i=0;i<10;i++){ const a=a0+i*TAU/10; const g=x.createRadialGradient(0,0,50,0,0,620); const c=i%2?'212,255,58':'255,106,43';
+    g.addColorStop(0,`rgba(${c},${.17+.13*p})`); g.addColorStop(1,`rgba(${c},0)`); x.fillStyle=g;
+    x.beginPath(); x.moveTo(0,0); x.arc(0,0,620,a-.09,a+.09); x.closePath(); x.fill(); } x.restore(); }
+function ball(t,Y,R){ x.save(); x.beginPath(); x.arc(CX,Y,R,0,TAU); x.fillStyle='#2a2a2a'; x.fill(); x.clip();
+  const N=7,M=14; for(let r=0;r<N;r++){ const l0=-Math.PI/2+Math.PI*r/N,l1=-Math.PI/2+Math.PI*(r+1)/N;
+    for(let k=0;k<M;k++){ const a=((k/M+t/DUR*4)%1)*TAU-Math.PI, b=a+TAU/M; if(b<-Math.PI/2||a>Math.PI/2) continue;
+      const A=Math.max(a,-Math.PI/2),B=Math.min(b,Math.PI/2), lit=.35+.65*Math.pow(Math.abs(Math.sin(a*2.3+r*1.9)),2), h=(k*5+r*3)%7;
+      x.globalAlpha=lit; x.fillStyle=h===0?C.orange:(h<3?C.lime:C.bone);
+      const p=(lo,la)=>[CX+R*Math.cos(la)*Math.sin(lo),Y+R*Math.sin(la)];
+      x.beginPath(); x.moveTo(...p(A,l0)); x.lineTo(...p(B,l0)); x.lineTo(...p(B,l1)); x.lineTo(...p(A,l1)); x.closePath(); x.fill();
+      x.globalAlpha=1; x.strokeStyle=C.carbon; x.lineWidth=2.5; x.stroke(); } } x.restore(); }
+function tree(t){ const CW=34,GAP=8, b=t*BPM/60, ph=phase(t);
+  for(let r=0;r<ROWS;r++){ const max=1+r, y=TOP+r*RH;
+    const lev=.62+.38*Math.abs(Math.sin(Math.PI*b/2+r*.85))*(.55+.45*pulseAt(t)); const on=Math.max(1,Math.round(max*lev));
+    for(let k=-max;k<=max;k++){ const X=CX+k*(CW+GAP)-CW/2, lit=Math.abs(k)<=on;
+      const orn=(k*3+r*5+90)%7===0; const blink=(Math.floor(b)+k+r+40)%2===0;
+      x.fillStyle=!lit?'#26301a':(orn?(blink?C.orange:C.bone):C.lime); x.globalAlpha=lit&&!orn?.72+.28*(1-Math.abs(k)/(max+1)):1;
+      rrect(X,y,CW,RH-12,8); x.fill(); } } x.globalAlpha=1; }
+function deck(t){ const y=TOP+ROWS*RH+6; x.fillStyle=C.orange; x.fillRect(CX-30,y-6,60,44);
+  rrect(170,y+36,740,150,24); x.fillStyle='#232323'; x.fill(); x.strokeStyle='#3a3a3a'; x.lineWidth=3; x.stroke();
+  for(const X of [290,790]){ const Y=y+111; x.fillStyle='#0c0c0c'; x.beginPath(); x.arc(X,Y,60,0,TAU); x.fill(); x.strokeStyle='#333'; x.lineWidth=2;
+    for(const r of [50,40,30]){ x.beginPath(); x.arc(X,Y,r,0,TAU); x.stroke(); }
+    x.fillStyle=C.lime; x.beginPath(); x.arc(X,Y,18,0,TAU); x.fill(); const a=TAU*8*t/DUR; x.strokeStyle=C.bone; x.lineWidth=5; x.beginPath(); x.moveTo(X+24*Math.cos(a),Y+24*Math.sin(a)); x.lineTo(X+56*Math.cos(a),Y+56*Math.sin(a)); x.stroke(); }
+  for(let i=0;i<5;i++){ const X=440+i*50, h=.3+.7*Math.abs(Math.sin(Math.PI*t*BPM/120+i*1.1)); x.fillStyle='#3a3a3a'; x.fillRect(X-3,y+62,6,98); x.fillStyle=i%2?C.orange:C.bone; rrect(X-14,y+62+(1-h)*80,28,18,5); x.fill(); } }
+function draw(t){ x.globalAlpha=1; x.fillStyle=C.carbon; x.fillRect(0,0,1080,1920); const BY=TOP-66;
+  rays(t,BY); snow(t); header();
+  const L=CFG.lines[phase(t)]; bigTitle(L[2], phase(t)===0?1:t-L[0], 460, 136, 132);
+  if(CFG.strap) txt(CFG.strap,80,668,'700 30px Plex',C.orange);
+  tree(t); deck(t); ball(t,BY,58+4*pulseAt(t)); }
+function events(){ return CFG.lines.map((l,i)=>({t:l[0],kind:i?'pop':'hit'})); }
+window.ready = fontsReady().then(()=>{ draw(0); return true; });
+</script></body></html>
