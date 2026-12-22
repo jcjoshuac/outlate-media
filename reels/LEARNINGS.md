@@ -68,3 +68,5 @@ Analysis plan: per post record time, day, format (Reel/carousel), reach, views, 
 ## No labels on Reels or videos (Joshua, 22 Dec 2026)
 
 Never put label or disclaimer lines on a Reel or video: no "18+", "Not sponsored", "AI-generated", "Guide only" or "Info as of". They all go in the caption, in full. Instagram adds its own AI label when isAiGenerated is true. The footer option was removed from reels/formats/brand.js. Carousels keep their footer and end card.
+
+- 22 Dec 2026: Joshua deleted the "5 people" Reel posted Tue 22 Dec 7:00pm (it had an on-video label). Reposted without the label Wed 23 Dec 7:00pm. For post-time test #2, ignore the deleted post and count the Wed 23 repost.
