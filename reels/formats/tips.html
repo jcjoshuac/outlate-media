@@ -3,7 +3,7 @@
 <script src="brand.js"></script>
 <script>
 // FORMAT: "Tips" — a fast numbered guide (save-bait). Hook, N tip cards (~2.6s each) with a progress bar, outro "SAVE THIS".
-// CFG: hook [l1,l2], hook_sub, tips [{n, head, body}], per, outro [l1,l2], outro_sub, footer
+// CFG: hook [l1,l2], hook_sub, tips [{n, head, body}], per, outro [l1,l2], outro_sub
 const HOOK = CFG.hook_dur || 1.8, PER = CFG.per || 2.6, T = CFG.tips, OUT0 = HOOK + T.length*PER;
 function draw(t){
   bg(t, 1300); header();

@@ -1,16 +1,15 @@
 {
   "format": "wheel", "duration": 12, "bpm": 120,
-  "footer": "Info as of 20 Dec 2026 · Guide only · Not sponsored",
   "strap": "THU 24 – SAT 26 DEC · CHRISTMAS WEEKEND",
   "lines": [[0,2.2,["STOP THE","*WHEEL.*"]],[2.2,6,["SCREENSHOT","*NOW.*"]],[6,9.5,["THAT'S YOUR","*CHRISTMAS.*"]],[9.5,12,["COMMENT WHAT","*YOU GOT.*"]]],
   "segments": [
-    {"short":"DASH BERLIN","day":"THU 24","name":"DASH BERLIN","det":"Marquee · Trance · 18+"},
+    {"short":"DASH BERLIN","day":"THU 24","name":"DASH BERLIN","det":"Marquee · Trance"},
     {"short":"XMAS EVE","day":"THU 24","name":"CHRISTMAS EVE","det":"Zouk · Hard dance & EDM"},
-    {"short":"HOLLABACK","day":"FRI 25","name":"HOLLABACK","det":"Marquee · 2010s pop · 18+"},
+    {"short":"HOLLABACK","day":"FRI 25","name":"HOLLABACK","det":"Marquee · 2010s pop"},
     {"short":"FLASHBACK","day":"FRI 25","name":"FLASHBACK XMAS","det":"Hard Rock Cafe · Unfiltered · 2000s"},
     {"short":"SOUNDCHECK","day":"FRI 25","name":"SOUNDCHECK","det":"Zouk Phuture · Techno"},
-    {"short":"WINSON","day":"SAT 26","name":"WINSON","det":"Marquee · Hard techno · 18+"},
-    {"short":"J. DILLON","day":"SAT 26","name":"JOSHUA DILLON","det":"MDLR · GIVE. · All night · 18+"},
+    {"short":"WINSON","day":"SAT 26","name":"WINSON","det":"Marquee · Hard techno"},
+    {"short":"J. DILLON","day":"SAT 26","name":"JOSHUA DILLON","det":"MDLR · GIVE. · All night"},
     {"short":"TOTAL RECALL","day":"SAT 26","name":"TOTAL RECALL","det":"Capital · 90s & 00s hits"}
   ]
 }

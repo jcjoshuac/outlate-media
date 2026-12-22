@@ -1,6 +1,5 @@
 {
   "format": "tips", "duration": 16.3, "bpm": 124,
-  "footer": "Info as of 20 Dec 2026 · Guide only · Not sponsored",
   "hook": ["NYE IN SG?", "*SAVE THIS.*"], "hook_sub": "4 THINGS TO SORT BEFORE THE COUNTDOWN",
   "strap": "NYE IN SG · 31 DEC",
   "per": 3.0,
@@ -10,6 +9,6 @@
     {"head": "DRESS THE PART", "body": "Marquee: smart casual, no shorts, singlets or sandals. Zouk: covered shoes."},
     {"head": "PLAN THE RIDE HOME", "body": "Sort how you're getting home before midnight, not after."}
   ],
-  "outro": ["SAVE IT.", "*SEND IT.*"], "outro_sub": "Tag your NYE crew. Plans can change, so check each venue's own page first.",
+  "outro": ["SAVE IT.", "*SEND IT.*"], "outro_sub": "Tag your NYE crew.",
   "preview_times": [0.1, 3.0, 5.8, 8.6, 11.6, 15.6]
 }

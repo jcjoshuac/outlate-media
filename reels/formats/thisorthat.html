@@ -4,7 +4,7 @@
 <script>
 // FORMAT: "This or that" — rapid-fire A/B picks with a shrinking timer; viewers comment their answers (A/B string) and tag friends.
 // Benchmark: Marquee 'HOT TAKES: table person or dance floor person?' (216K views on 78.6K followers, Mar 2026).
-// CFG: hook [l1,l2], hook_sub, pairs [[A,B,subA?,subB?]], per (seconds per pair), outro [l1,l2], outro_sub, footer
+// CFG: hook [l1,l2], hook_sub, pairs [[A,B,subA?,subB?]], per (seconds per pair), outro [l1,l2], outro_sub
 const HOOK = CFG.hook_dur || 1.6, PER = CFG.per || 2, P = CFG.pairs, OUT0 = HOOK + P.length*PER;
 function card(Y, label, sub, col, fg, slide, tag){
   const X = 80 + slide; rrect(X, Y, 920, 300, 28); x.fillStyle=col; x.fill();

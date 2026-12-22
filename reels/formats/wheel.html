@@ -3,7 +3,7 @@
 <script src="brand.js"></script>
 <script>
 // FORMAT: "Stop the wheel" — a seamless 12s loop; viewers screenshot to 'pick' their night, then comment it.
-// CFG: segments [{short, day, name, det}] (6–10), lines [[from,to,[l1,l2]]], strap, footer, duration
+// CFG: segments [{short, day, name, det}] (6–10), lines [[from,to,[l1,l2]]], strap, duration
 const SEG = CFG.segments, N = SEG.length, SA = 2*Math.PI/N, DUR = CFG.duration || 12;
 const BASE = Math.PI, AMP = 0.86*Math.PI;   // 6 turns in 12s, fast-slow-fast, loops cleanly
 function ang(t){ return BASE*t + AMP*(6/(2*Math.PI))*Math.sin(2*Math.PI*t/6); }

@@ -14,12 +14,11 @@ function bg(t, cy=1240){
   const pl=pulseAt(t); x.strokeStyle='#222'; x.lineWidth=2;
   for (const r of [360,460,560]) { x.beginPath(); x.arc(540,cy,r+pl*6,0,2*Math.PI); x.stroke(); }
 }
-// header + disclaimer line, always visible from frame 1
+// header, always visible from frame 1 (no labels or disclaimers on Reels: caption only)
 function header(){
   txt('OUT LATE', 80, 312, '34px AB', C.bone);
   x.fillStyle=C.lime; x.beginPath(); x.arc(80+x.measureText('OUT LATE').width+20, 300, 7, 0, 2*Math.PI); x.fill();
   txt('@outlate.sg', 1000, 312, '500 26px Plex', C.muted, 'right');
-  if (CFG.footer) txt(CFG.footer, 80, 356, '500 24px Plex', C.muted);
 }
 // big two-line title; '*word*' = lime. pop-in scale from local time lt (pass 1 to show fully)
 function bigTitle(lines, lt, y0=478, size=124, step=126){

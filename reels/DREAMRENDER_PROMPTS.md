@@ -38,4 +38,4 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Adults clearly 25+, a mixed Singapore crowd, smart-casual, warm and fun.
 - No real venues, logos, brands, celebrities or real DJs; no venue rankings. Drinks and alcohol are fine shown responsibly (14 Dec 2026, Joshua); never smoking, drugs, or anything messy, unsafe or drunk-looking.
 - End card asks for a tag or comment and shows @outlate.sg.
-- Posted as AI-generated (isAiGenerated true) with "AI-generated video" label and 18+ / Not sponsored.
+- No labels on the video itself (Joshua, 22 Dec 2026): never overlay "AI-generated", "18+", "Not sponsored" or similar. Put them in the caption. Still set isAiGenerated true so Instagram adds its own label.

@@ -64,3 +64,7 @@ Rotation (each posting day cycles through all three times over three weeks; keep
 | 11 Jan | 4th post: 7:00 | repeat week of 21 Dec | | |
 
 Analysis plan: per post record time, day, format (Reel/carousel), reach, views, likes, saves, shares, follows. Compare times within the same format first (Reels vs Reels), since format swamps time. Small sample: report as a lean, not a verdict.
+
+## No labels on Reels or videos (Joshua, 22 Dec 2026)
+
+Never put label or disclaimer lines on a Reel or video: no "18+", "Not sponsored", "AI-generated", "Guide only" or "Info as of". They all go in the caption, in full. Instagram adds its own AI label when isAiGenerated is true. The footer option was removed from reels/formats/brand.js. Carousels keep their footer and end card.
