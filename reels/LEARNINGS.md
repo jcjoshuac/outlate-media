@@ -49,3 +49,18 @@ Read: 7pm leads, but format (Reel vs carousel) and the account warming up explai
 - End with one ask that produces comments: answers, picks or tags. (from benchmarks: identity questions)
 - Post discovery Reels Mon–Thu evenings, not Fri/Sat nights when the audience is out. (Joshua, 9 Dec 2026)
 - Test one variable at a time between Reels of the same format (hook wording, length, BPM) and note which changed.
+
+## Post-time test #2: 6:30 vs 7:00 vs 7:30pm (from 21 Dec 2026)
+
+Joshua's call (22 Dec): rotate only 6:30pm, 7:00pm and 7:30pm SGT. Analyse after a few weeks (target: mid/late Jan 2027): best time overall, and best time per day if the data allows.
+
+Rotation (each posting day cycles through all three times over three weeks; keep posts ≥24h apart):
+
+| Week of | Mon/Sun | Tue | Thu | Sat |
+|---|---|---|---|---|
+| 21 Dec | Mon 21: 7:00 (Christmas carousel) | 7:00 (5 people) | 6:30 (Christmas wheel) | 7:30 (NYE tips) |
+| 28 Dec | 4th post: 7:30 | 6:30 (POV) | 7:30 | 7:00 |
+| 4 Jan | 4th post: 6:30 | 7:30 | 7:00 | 6:30 |
+| 11 Jan | 4th post: 7:00 | repeat week of 21 Dec | | |
+
+Analysis plan: per post record time, day, format (Reel/carousel), reach, views, likes, saves, shares, follows. Compare times within the same format first (Reels vs Reels), since format swamps time. Small sample: report as a lean, not a verdict.
