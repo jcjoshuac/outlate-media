@@ -11,7 +11,7 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Characters/beats: The Planner, The Front-Row Dancer, The One Filming Everything, The Song Requester, The Supper Suggester
 - End: "WHICH ONE ARE YOU? TAG YOUR CREW"
 - Outcome: recut by us to 20.5s with our own beat; scheduled Tue 22 Dec 7pm. Learning: Dream Render's shots run ~5s each, so ask for 3s shots; it opened on backs-to-camera, so ask for a face in frame 1; its audio came out quiet.
-- Result: (fill after posting)
+- Result: reposted without label Wed 23 Dec 7:00pm. At ~4 hours: 4 reach, 8 views, avg watch 8.7s of 20.5s, 0 likes/comments/shares. Too early to judge; recheck at day 3 and day 7.
 
 ### #2 — 14 Dec 2026 — "POV: you said you'd leave at 1am"
 - Format: POV timeline with clock timestamps (benchmark: Zouk "me: staying in / the movie:", 91.8K; TSL "POV / the things I'd do", 284K)
@@ -21,8 +21,16 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Outcome: 15s, 2s shots, face in frame 1 (lessons from #1 worked). Dropped the 12:30AM beat. Audio again quiet (-25 dB, raised to -16). Baked-in text sat outside IG safe zones (hook box near the top, 1AM box at the bottom), so we zoomed the 1AM shot 1.2x to lift it. Scheduled Tue 29 Dec 7:30pm, marked AI-generated.
 - Result: (fill after posting)
 
+### #3 — 24 Dec 2026 — "Things you only hear in the queue at 11pm"
+- Format: "things you only hear", quotes with visual punchlines (benchmark: Unfiltered "You know it's an Unfiltered party when…", 123K, 6.9x followers)
+- Hook: "THINGS YOU ONLY HEAR IN THE QUEUE AT 11PM"
+- Beats: "I'M 5 MINS AWAY" (in a bathrobe at home) · "WAIT, COVERED SHOES?" (looks down at slippers) · "WHO HAS THE TICKETS?" (everyone points at each other) · "IS THIS THE RIGHT QUEUE?" (whole group turns around) · "THAT'S MY SONG!" (queue dances to the bass through the door)
+- End: "WHAT DID WE MISS? COMMENT IT"
+- Target slot: Tue 5 Jan 2027, 7:30pm (post-time rotation). Target length 17s: shorter shots because early watch times are short.
+- Result: (fill after posting)
+
 ## Idea bank (unused; strike through when used)
-- Things you only hear in the club queue in SG ("got ID?", "which entrance?", "wait, covered shoes ah?")
+- ~~Things you only hear in the club queue in SG~~ (used as #3, 24 Dec 2026)
 - How each friend replies in the group chat when someone says "out tonight?"
 - Your music taste as a night out (EDM fan vs techno head vs throwback lover vs hip-hop head)
 - The 6 stages of getting ready for a Saturday night
