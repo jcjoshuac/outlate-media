@@ -26,7 +26,7 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Hook: "THINGS YOU ONLY HEAR IN THE QUEUE AT 11PM"
 - Beats: "I'M 5 MINS AWAY" (in a bathrobe at home) · "WAIT, COVERED SHOES?" (looks down at slippers) · "WHO HAS THE TICKETS?" (everyone points at each other) · "IS THIS THE RIGHT QUEUE?" (whole group turns around) · "THAT'S MY SONG!" (queue dances to the bass through the door)
 - End: "WHAT DID WE MISS? COMMENT IT"
-- Outcome: 17s, 720x1280, all lines spelled correctly, face in frame 1. Posted exactly as Joshua sent it, scheduled Mon 28 Dec 7:00pm (his choice of day). Hook text only appears after frame 1, so the cover uses the 1.0s frame. Audio -21.5 dB mean (quieter than our own Reels at about -10 to -11). Next prompt: ask for the hook text to be on screen from the very first frame, and avoid religious dress in club scenes.
+- Outcome: 17s, 720x1280, all lines spelled correctly, face in frame 1. Posted exactly as Joshua sent it, scheduled Mon 28 Dec 7:00pm (his choice of day). Hook text only appears after frame 1, so the cover uses the 1.0s frame. Audio -21.5 dB mean (quieter than our own Reels at about -10 to -11). Next prompt: ask for the hook text to be on screen from the very first frame, and avoid religious dress in club scenes. Joshua regenerated the queue shot in Dream Render without the headscarf (24 Dec); v2 replaced v1 in Buffer. Lesson: Dream Render can edit a single shot and leave the rest intact when told exactly which shot to change.
 - Result: (fill after posting)
 
 ## Idea bank (unused; strike through when used)
