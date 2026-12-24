@@ -29,6 +29,15 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Outcome: 17s, 720x1280, all lines spelled correctly, face in frame 1. Posted exactly as Joshua sent it, scheduled Mon 28 Dec 7:00pm (his choice of day). Hook text only appears after frame 1, so the cover uses the 1.0s frame. Audio -21.5 dB mean (quieter than our own Reels at about -10 to -11). Next prompt: ask for the hook text to be on screen from the very first frame, and avoid religious dress in club scenes. Joshua regenerated the queue shot in Dream Render without the headscarf (24 Dec); v2 replaced v1 in Buffer. Lesson: Dream Render can edit a single shot and leave the rest intact when told exactly which shot to change.
 - Result: (fill after posting)
 
+### #4 — 24 Dec 2026 — "Your 1st night out vs your 10th"
+- Format: before/after, same person, paired hard cuts (benchmark: Marquee "table person or dance floor person?", 216K pick-a-side; Zouk "me: … / the movie: …" two-part contrast, 91.8K)
+- Hook: "YOUR 1ST NIGHT OUT VS YOUR 10TH"
+- Character: one Singaporean Indian man in his late 20s, buttoned-up and nervous (1st) vs relaxed (10th)
+- Beats: "1ST: HERE AT 9PM" / "10TH: 11:30 SHARP" · "1ST: NEW STIFF SHOES" / "10TH: COMFY SNEAKERS" · "1ST: KNOWS 1 SONG" / "10TH: KNOWS EVERY DROP"
+- End: "ARE YOU A 1 OR A 10? COMMENT IT"
+- Target slot: Tue 5 Jan 2027, 6:30pm (Week B of the post-time test), unless Joshua names another day. Target length 20s.
+- Result: (fill after posting)
+
 ## Idea bank (unused; strike through when used)
 - ~~Things you only hear in the club queue in SG~~ (used as #3, 24 Dec 2026)
 - How each friend replies in the group chat when someone says "out tonight?"
@@ -36,7 +45,7 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - The 6 stages of getting ready for a Saturday night
 - Every SG night out ends with one of these suppers (prata, McDonald's, bak kut teh, Hokkien mee)
 - Dress code check: outfits that work for a smart-casual club night (dos only, no shaming)
-- Rate the night: first time at the club vs tenth time
+- ~~Rate the night: first time at the club vs tenth time~~ (used as #4, 24 Dec 2026)
 - Night out in SG, but every scene is a different decade (70s disco to 2020s)
 
 ## Rules every prompt must follow
