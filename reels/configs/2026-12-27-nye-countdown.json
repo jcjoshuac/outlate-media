@@ -1,0 +1,247 @@
+{
+ "format": "countdown",
+ "duration": 18.75,
+ "bpm": 128,
+ "hook": [
+  "COUNT DOWN",
+  "TO 2027."
+ ],
+ "hook_sub": "10 NYE PARTIES. PAUSE ON YOURS.",
+ "parties": [
+  [
+   "BEACH COUNTDOWN",
+   "1-Altitude Coast · GLHF",
+   "Sentosa · from 6pm · midnight fireworks"
+  ],
+  [
+   "THE FINAL COUNTDOWN",
+   "NOVA",
+   "Rooftop DJs till 3am"
+  ],
+  [
+   "BIANCO",
+   "Chimi's Especial",
+   "All white by the bay · 7pm–1am"
+  ],
+  [
+   "KISS ME, DARLING",
+   "Lulu's Lounge",
+   "80s glam · DJ IKU from Japan"
+  ],
+  [
+   "ROOM OF FATE",
+   "Jungle Ballroom",
+   "DJ ChiChi · 9pm–3am"
+  ],
+  [
+   "OLLY JAMES",
+   "Zouk",
+   "Trance, techno & hard dance · from 10pm"
+  ],
+  [
+   "JONAS BLUE",
+   "Marquee",
+   "Feel-good dance anthems"
+  ],
+  [
+   "MASQUERADE",
+   "Destino",
+   "Tamil & Indian hits by the river · 10pm–4am"
+  ],
+  [
+   "DROP IT LIKE IT'S 2027",
+   "Dashi Go-Go",
+   "Throwbacks & club hits on Level 39"
+  ],
+  [
+   "RESIDENTS' NYE",
+   "Exit Reality",
+   "Fireworks from the balcony, Boat Quay"
+  ]
+ ],
+ "outro": [
+  "HAPPY",
+  "2027."
+ ],
+ "outro_sub": "COMMENT YOUR NUMBER",
+ "music": {
+  "melody": [
+   [
+    69,
+    4,
+    1
+   ],
+   [
+    69,
+    5,
+    0.5
+   ],
+   [
+    73,
+    6,
+    0.5
+   ],
+   [
+    71,
+    7,
+    1
+   ],
+   [
+    71,
+    8,
+    0.5
+   ],
+   [
+    74,
+    9,
+    0.5
+   ],
+   [
+    72,
+    10,
+    1
+   ],
+   [
+    72,
+    11,
+    0.5
+   ],
+   [
+    76,
+    12,
+    0.5
+   ],
+   [
+    74,
+    13,
+    1
+   ],
+   [
+    74,
+    14,
+    0.5
+   ],
+   [
+    77,
+    15,
+    0.5
+   ],
+   [
+    76,
+    16,
+    1
+   ],
+   [
+    76,
+    17,
+    0.5
+   ],
+   [
+    80,
+    18,
+    0.5
+   ],
+   [
+    77,
+    19,
+    1
+   ],
+   [
+    77,
+    20,
+    0.5
+   ],
+   [
+    80,
+    21,
+    0.5
+   ],
+   [
+    79,
+    22,
+    1
+   ],
+   [
+    79,
+    23,
+    0.5
+   ],
+   [
+    83,
+    24,
+    0.5
+   ],
+   [
+    81,
+    25,
+    1
+   ],
+   [
+    81,
+    26,
+    0.5
+   ],
+   [
+    84,
+    27,
+    0.5
+   ],
+   [
+    83,
+    28,
+    1
+   ],
+   [
+    83,
+    29,
+    0.5
+   ],
+   [
+    87,
+    30,
+    0.5
+   ],
+   [
+    84,
+    31,
+    1
+   ],
+   [
+    84,
+    32,
+    0.5
+   ],
+   [
+    87,
+    33,
+    0.5
+   ],
+   [
+    81,
+    34,
+    1
+   ],
+   [
+    84,
+    35,
+    1
+   ],
+   [
+    88,
+    36,
+    3
+   ]
+  ],
+  "melody_gain": 0.28
+ },
+ "preview_times": [
+  0.03,
+  2.6,
+  4.0,
+  5.4,
+  8.2,
+  9.6,
+  13.8,
+  17.8
+ ]
+}

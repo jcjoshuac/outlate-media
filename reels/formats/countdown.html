@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css"></head>
+<body style="margin:0;background:#141414"><canvas id="c" width="1080" height="1920" style="display:block"></canvas>
+<script src="brand.js"></script>
+<script>
+// FORMAT: "Countdown" — 10 to 1, one party per number, colour flips and firework bursts on the beat. Not a ranking: say so in the caption.
+// CFG: hook [l1,l2], hook_sub, parties [[name, venue, detail]], outro [l1,l2], outro_sub. Hook = 4 beats, each party = 3 beats.
+const B=60/BPM, H=4*B, PER=3*B, P=CFG.parties, N=P.length, OUT=H+N*PER, TAU=Math.PI*2, CY=790;
+const PAL=[[C.carbon,C.lime,C.bone,C.soft,C.orange],[C.lime,C.carbon,C.carbon,'#33390f',C.orange],[C.carbon,C.orange,C.bone,C.soft,C.lime],[C.bone,C.carbon,C.carbon,'#4a4640',C.orange]];
+const rnd=i=>{ const s=Math.sin(i*91.7+3.1)*43758.5453; return s-Math.floor(s); };
+function head(fg,mut){ txt('OUT LATE',80,312,'34px AB',fg); x.font='34px AB'; const w=x.measureText('OUT LATE').width; x.fillStyle=fg===C.carbon?C.orange:C.lime; x.beginPath(); x.arc(100+w,300,7,0,TAU); x.fill(); txt('@outlate.sg',1000,312,'500 26px Plex',mut,'right'); }
+function burst(cx,cy,lt,seed,R,cols){ if(lt<0||lt>1.3) return; const p=ease(lt/1.1), a=Math.pow(Math.max(0,1-lt/1.3),.7); x.save(); x.lineCap='round';
+  for(const [k,n] of [[1,30],[.66,22],[.36,14]]) for(let i=0;i<n;i++){ const an=i/n*TAU+rnd(seed+k)*2, r1=R*k*(.82+.18*rnd(seed+i))*p, len=R*(.10+.32*(1-p)), r0=Math.max(0,r1-len), g=60*lt*lt; x.strokeStyle=cols[(i+(k<1?1:0))%cols.length];
+    x.globalAlpha=a*.45; x.lineWidth=5; x.beginPath(); x.moveTo(cx+r0*Math.cos(an),cy+r0*Math.sin(an)+g*.6); x.lineTo(cx+r1*Math.cos(an),cy+r1*Math.sin(an)+g); x.stroke();
+    x.globalAlpha=a; x.fillStyle=x.strokeStyle; x.beginPath(); x.arc(cx+r1*Math.cos(an),cy+r1*Math.sin(an)+g,8*(1-p*.35),0,TAU); x.fill(); } x.restore(); }
+function ring(col,dim,frac,r,CYY=790){ const CY=CYY; x.lineWidth=16; x.strokeStyle=dim; x.beginPath(); x.arc(540,CY,r,0,TAU); x.stroke(); x.strokeStyle=col; x.lineCap='round'; x.beginPath(); x.arc(540,CY,r,-Math.PI/2,-Math.PI/2+TAU*frac); x.stroke();
+  for(let i=0;i<60;i++){ const a=i/60*TAU,l=i%5?12:26; x.lineWidth=i%5?3:6; x.strokeStyle=dim; x.beginPath(); x.moveTo(540+(r-34)*Math.cos(a),CY+(r-34)*Math.sin(a)); x.lineTo(540+(r-34-l)*Math.cos(a),CY+(r-34-l)*Math.sin(a)); x.stroke(); } }
+function draw(t){ x.globalAlpha=1;
+  if(t<H||t>=OUT){ const o=t>=OUT, lt=o?t-OUT:t; x.fillStyle=C.carbon; x.fillRect(0,0,1080,1920); const cols=[C.lime,C.orange,C.bone];
+    const F=o?[[540,1080,0,330],[250,1330,.35,240],[840,1300,.6,250],[540,1240,1.1,330],[300,1080,1.5,230],[800,1080,1.8,240]]:[[900,1000,-.3,260],[190,1420,-.12,240],[880,1460,.6,250]];
+    F.forEach((f,i)=>burst(f[0],f[1],lt-f[2],i*40+7,f[3],cols)); head(C.bone,C.muted);
+    const L=o?CFG.outro:CFG.hook; bigTitle([L[0],'*'+L[1]+'*'],o?lt:1,o?640:580,o?190:140,o?184:140);
+    if(!o){ ring(C.lime,'#2b2b2b',1-.04*(1+lt/H),290,1190); x.font='170px AB'; x.fillStyle=C.bone; x.textAlign='center'; const ss=56+Math.floor(lt/B); txt('11:59',540,1225,'150px AB',C.bone,'center'); txt(':'+ss,540,1310,'700 64px Plex',C.lime,'center'); }
+    const y=o?940:790; const f=fit(o?CFG.outro_sub:CFG.hook_sub,o?58:44,920,'Plex','700'); txt(o?CFG.outro_sub:CFG.hook_sub,80,y,`700 ${f}px Plex`,C.orange); return; }
+  const i=Math.min(N-1,Math.floor((t-H)/PER)), lt=t-H-i*PER, [bg0,num,fg,sub,acc]=PAL[i%4], light=bg0!==C.carbon;
+  x.fillStyle=bg0; x.fillRect(0,0,1080,1920); const dim=light?'rgba(20,20,20,.16)':'#2b2b2b';
+  burst(170,1500,lt,i*50,300,[acc,num]); burst(910,560,lt-.12,i*50+9,280,[num,acc]);
+  head(fg,light?fg:C.muted); ring(acc,dim,1-lt/PER,345);
+  const s=1+.28*Math.pow(1-Math.min(1,lt/.22),3); x.save(); x.translate(540,CY); x.scale(s,s); x.font='400px AB'; x.fillStyle=num; x.textAlign='center'; const n=String(N-i); if(n.length>1) x.font='310px AB'; x.fillText(n,0,n.length>1?112:145); x.restore();
+  const [a,b,c]=P[i], sl=40*(1-ease(lt/.2)); let f=fit(a,104,920,'AB'); txt(a,540,1300+sl,`${f}px AB`,fg,'center');
+  txt(b,540,1376+sl,'800 52px Archivo',light?fg:num,'center'); f=fit(c,38,920,'Archivo','600'); txt(c,540,1438+sl,`600 ${f}px Archivo`,sub,'center'); }
+function events(){ const e=[{t:0,kind:'hit'}]; for(let i=0;i<N;i++) e.push({t:H+i*PER,kind:'pop'}); e.push({t:OUT-.35,kind:'whoosh'},{t:OUT,kind:'hit'}); return e; }
+window.ready = fontsReady().then(()=>{ draw(0); return true; });
+</script></body></html>
