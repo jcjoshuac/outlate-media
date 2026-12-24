@@ -35,7 +35,7 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Character: one Singaporean Indian man in his late 20s, buttoned-up and nervous (1st) vs relaxed (10th)
 - Beats: "1ST: HERE AT 9PM" / "10TH: 11:30 SHARP" · "1ST: NEW STIFF SHOES" / "10TH: COMFY SNEAKERS" · "1ST: KNOWS 1 SONG" / "10TH: KNOWS EVERY DROP"
 - End: "ARE YOU A 1 OR A 10? COMMENT IT"
-- Target slot: Tue 5 Jan 2027, 6:30pm (Week B of the post-time test), unless Joshua names another day. Target length 20s.
+- Outcome: 20s, 720x1280, same face throughout, all text spelled correctly, hook text on frame 1 (lesson worked). Posted exactly as sent, scheduled Sat 2 Jan 2027 6:30pm (his choice of day). Audio -20.5 dB mean, quiet again. Text sits at about 6-24% of frame height, higher than the 15% asked for: next time say "text starts one fifth of the way down the frame". It added its own end card ("Out Late / Comment 1 or 10").
 - Result: (fill after posting)
 
 ## Idea bank (unused; strike through when used)
