@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css"></head>
+<body style="margin:0;background:#141414"><canvas id="c" width="1080" height="1920" style="display:block"></canvas>
+<script src="brand.js"></script>
+<script>
+// FORMAT: "Bingo" — a 3x3 card, stamped on the beat until a line wins, then wiped clean to screenshot and play.
+// CFG: lines [[from,to,[l1,l2]]], straps (one per line), cells (9, \n allowed; index 4 = free), order, win, stamp_from, stamp_every
+const S=296, G=16, X0=80, Y0=740, TAU=Math.PI*2, WIN=CFG.lines[2][0], CLR=CFG.lines[3][0];
+const pos=i=>[X0+(i%3)*(S+G),Y0+Math.floor(i/3)*(S+G)];
+const rnd=i=>{ const s=Math.sin(i*57.9+2.3)*43758.5453; return s-Math.floor(s); };
+function draw(t){ x.globalAlpha=1; x.fillStyle=C.carbon; x.fillRect(0,0,1080,1920); header();
+  const li=Math.max(0,CFG.lines.findIndex(l=>t>=l[0]&&t<l[1])), L=CFG.lines[li]; let ls=L[2]; bigTitle(ls,li?t-L[0]:1,480,li===3?116:136,128); txt(CFG.straps[li],80,684,'700 34px Plex',C.orange);
+  CFG.cells.forEach((c,i)=>{ const [X,Y]=pos(i), k=CFG.order.indexOf(i), st=CFG.stamp_from+k*CFG.stamp_every, on=k>=0&&t>=st&&t<CLR, w=t>=WIN&&t<CLR&&CFG.win.includes(i), free=i===4;
+    const b=w?1+.05*pulseAt(t):1+(free&&t<CFG.stamp_from?.03*pulseAt(t):0); x.save(); x.translate(X+S/2,Y+S/2); x.scale(b,b); rrect(-S/2,-S/2,S,S,26); x.fillStyle=w?C.lime:(free?C.orange:'#222'); x.fill(); x.strokeStyle=w?C.lime:(free?C.orange:'#3a3a3a'); x.lineWidth=4; x.stroke();
+    if(on){ const lt=t-st, p=1+1.1*Math.pow(1-Math.min(1,lt/.16),2); x.save(); x.scale(p,p); if(!w&&!free){ rrect(-S/2,-S/2,S,S,26); x.fillStyle='#33400f'; x.fill(); x.strokeStyle=C.lime; x.lineWidth=8; x.stroke(); } x.restore(); }
+    const rows=c.split('\n'); let f=60; rows.forEach(r=>{ f=Math.min(f,fit(r,60,S-36,'AB')); }); rows.forEach((r,j)=>txt(r,0,(j-(rows.length-1)/2)*(f+10)+f*.36,`${f}px AB`,(w||free)?C.carbon:C.bone,'center'));
+    if(on){ const lt=t-st, p=1+1.6*Math.pow(1-Math.min(1,lt/.18),2); x.translate(S/2-44,-S/2+44); x.scale(p,p); x.fillStyle=(w||free)?C.carbon:C.lime; x.beginPath(); x.arc(0,0,34,0,TAU); x.fill(); x.strokeStyle=(w||free)?C.lime:C.carbon; x.lineWidth=9; x.lineCap='round'; x.lineJoin='round'; x.beginPath(); x.moveTo(-15,1); x.lineTo(-4,13); x.lineTo(16,-11); x.stroke(); }
+    x.restore(); });
+  if(t>=WIN&&t<CLR){ const lt=t-WIN; for(let i=0;i<70;i++){ const a=rnd(i)*TAU, v=500+rnd(i+99)*900, X=540+Math.cos(a)*v*lt, Y=1190+Math.sin(a)*v*lt+700*lt*lt; x.save(); x.translate(X,Y); x.rotate(a+lt*6); x.globalAlpha=Math.max(0,1-lt/1.8); x.fillStyle=[C.lime,C.orange,C.bone][i%3]; x.fillRect(-9,-15,18,30); x.restore(); } } }
+function events(){ const e=[{t:0,kind:'hit'}]; CFG.order.forEach((_,k)=>e.push({t:CFG.stamp_from+k*CFG.stamp_every,kind:'pop'},{t:CFG.stamp_from+k*CFG.stamp_every,kind:'hit'})); e.push({t:WIN,kind:'hit'},{t:CLR,kind:'whoosh'}); return e; }
+window.ready = fontsReady().then(()=>{ draw(0); return true; });
+</script></body></html>

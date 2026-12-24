@@ -1,0 +1,185 @@
+{
+ "format": "departures",
+ "duration": 15,
+ "bpm": 128,
+ "title": [
+  "NYE",
+  "*DEPARTURES.*"
+ ],
+ "strap": "THU 31 DEC · TOMORROW NIGHT",
+ "rows": [
+  [
+   "18:00",
+   "BEACH COUNTDOWN",
+   "1-ALTITUDE COAST"
+  ],
+  [
+   "19:00",
+   "BIANCO",
+   "CHIMI'S ESPECIAL"
+  ],
+  [
+   "20:00",
+   "NYE FIESTA",
+   "TECHITO"
+  ],
+  [
+   "20:30",
+   "START 2027",
+   "HOMEDUSK"
+  ],
+  [
+   "21:00",
+   "REVERIE LIVE",
+   "THE BLACKBIRD"
+  ],
+  [
+   "21:00",
+   "ROOM OF FATE",
+   "JUNGLE BALLROOM"
+  ],
+  [
+   "22:00",
+   "OLLY JAMES",
+   "ZOUK"
+  ],
+  [
+   "22:00",
+   "NEW YEAR'S EVE",
+   "CAPITAL"
+  ],
+  [
+   "22:00",
+   "MASQUERADE",
+   "DESTINO"
+  ]
+ ],
+ "last": [
+  "00:00",
+  "HAPPY 2027",
+  "EVERYWHERE"
+ ],
+ "outro": [
+  "PICK YOUR",
+  "*FLIGHT.*"
+ ],
+ "outro_strap": "COMMENT YOUR BOARDING TIME",
+ "music": {
+  "melody": [
+   [
+    69,
+    4,
+    0.5
+   ],
+   [
+    69,
+    4.5,
+    0.5
+   ],
+   [
+    72,
+    6,
+    0.5
+   ],
+   [
+    72,
+    6.5,
+    0.5
+   ],
+   [
+    76,
+    8,
+    0.5
+   ],
+   [
+    76,
+    8.5,
+    0.5
+   ],
+   [
+    81,
+    10,
+    0.5
+   ],
+   [
+    81,
+    10.5,
+    0.5
+   ],
+   [
+    69,
+    12,
+    0.5
+   ],
+   [
+    69,
+    12.5,
+    0.5
+   ],
+   [
+    72,
+    14,
+    0.5
+   ],
+   [
+    72,
+    14.5,
+    0.5
+   ],
+   [
+    76,
+    16,
+    0.5
+   ],
+   [
+    76,
+    16.5,
+    0.5
+   ],
+   [
+    81,
+    18,
+    0.5
+   ],
+   [
+    81,
+    18.5,
+    0.5
+   ],
+   [
+    69,
+    20,
+    0.5
+   ],
+   [
+    69,
+    20.5,
+    0.5
+   ],
+   [
+    81,
+    24,
+    1
+   ],
+   [
+    84,
+    25,
+    1
+   ],
+   [
+    88,
+    26,
+    3
+   ]
+  ],
+  "melody_gain": 0.24
+ },
+ "preview_times": [
+  0.03,
+  2.2,
+  5.2,
+  9.5,
+  11.6,
+  14.5
+ ]
+}

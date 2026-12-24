@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css"></head>
+<body style="margin:0;background:#141414"><canvas id="c" width="1080" height="1920" style="display:block"></canvas>
+<script src="brand.js"></script>
+<script>
+// FORMAT: "Departures" — a split-flap airport board; rows flip in on the beat, sorted by start time (not a ranking).
+// CFG: title, strap, rows [[time, party, venue]] (9), last [time, party, venue], outro, outro_strap. Row k lands at 4+2k beats.
+const B=60/BPM, R=CFG.rows, Y0=720, RH=86, CH="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789:+'";
+const at=k=>(4+2*k)*B, LAST=at(R.length), OUT=LAST+2*B;
+const rnd=i=>{ const s=Math.sin(i*73.3+1.7)*43758.5453; return s-Math.floor(s); };
+function flap(str,X,Y,n,cw,h,fs,col,lt,seed){ for(let i=0;i<n;i++){ const c=str[i]||' ', land=.05+i*.022; let ch=c; if(lt<0) ch=' '; else if(lt<land+.22) ch=lt<land*.4?' ':CH[Math.floor(rnd(seed+i*7+Math.floor(lt*22))*CH.length)];
+    const x0=X+i*cw; rrect(x0+1,Y,cw-3,h,4); x.fillStyle='#242424'; x.fill(); x.fillStyle='#191919'; x.fillRect(x0+1,Y+h/2-1,cw-3,2); if(ch!==' ') txt(ch,x0+cw/2-.5,Y+h*.5+fs*.35,`700 ${fs}px Plex`,col,'center'); } }
+function row(r,Y,lt,seed,hot){ flap(r[0],76,Y,5,27,70,42,hot?C.lime:C.orange,lt,seed); flap(r[1],222,Y,15,27.4,70,43,hot?C.lime:C.bone,lt,seed+99); flap(r[2],644,Y,16,22.6,70,33,hot?C.lime:C.soft,lt,seed+199); }
+function draw(t){ x.globalAlpha=1; x.fillStyle=C.carbon; x.fillRect(0,0,1080,1920); header();
+  const o=t>=OUT; bigTitle(o?CFG.outro:CFG.title,o?t-OUT:1,470,128,126); txt(o?CFG.outro_strap:CFG.strap,80,655,'700 34px Plex',C.orange);
+  rrect(56,694,968,R.length*RH+RH+38,22); x.fillStyle='#1a1a1a'; x.fill(); x.strokeStyle='#333'; x.lineWidth=3; x.stroke();
+  R.forEach((r,k)=>{ const lt=k<2?9:t-at(k-0); const now=t>=at(k)&&t<at(k)+2*B&&t<LAST; row(r,Y0+k*RH,k<2?(t<at(k)?9:t-at(k)):lt,k*31,now); });
+  const Y=Y0+R.length*RH, bl=t>=LAST; if(bl){ const p=pulseAt(t); x.fillStyle=`rgba(212,255,58,${.12+.2*p})`; x.fillRect(62,Y-6,956,82); } row(CFG.last,Y,t-LAST,777,true); }
+function events(){ const e=[{t:0,kind:'hit'}]; for(let k=0;k<R.length;k++) for(let j=0;j<9;j++) e.push({t:at(k)+j*.04,kind:'tick'}); e.push({t:LAST,kind:'hit'},{t:OUT,kind:'pop'}); return e; }
+window.ready = fontsReady().then(()=>{ draw(0); return true; });
+</script></body></html>
