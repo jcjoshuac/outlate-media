@@ -45,6 +45,8 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Never modify a Dream Render video (Joshua, 24 Dec 2026): no recut, zoom, upscale, audio change or label. Post the exact file he sends, set isAiGenerated true in Buffer, and put every disclaimer in the caption. If something looks wrong, tell him instead of editing.
 - 9:16, 15–25s, hook text on frame 1 with a face in shot, shots about 3s each, hard cuts on the beat, big centred text (never at the top or bottom edge).
 - Adults clearly 25+, a mixed Singapore crowd, smart-casual, warm and fun.
+- No religious clothing or symbols on anyone (hijabs, turbans, visible crosses and so on), since every scene is nightlife (Joshua, 24 Dec 2026). Say it in the Avoid line of every prompt.
+- Ask for the hook text to be on screen from the very first frame.
 - No real venues, logos, brands, celebrities or real DJs; no venue rankings. Drinks and alcohol are fine shown responsibly (14 Dec 2026, Joshua); never smoking, drugs, or anything messy, unsafe or drunk-looking.
 - End card asks for a tag or comment and shows @outlate.sg.
 - No labels on the video itself (Joshua, 22 Dec 2026): never overlay "AI-generated", "18+", "Not sponsored" or similar. Put them in the caption. Still set isAiGenerated true so Instagram adds its own label.
