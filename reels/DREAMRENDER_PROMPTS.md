@@ -26,7 +26,7 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Hook: "THINGS YOU ONLY HEAR IN THE QUEUE AT 11PM"
 - Beats: "I'M 5 MINS AWAY" (in a bathrobe at home) · "WAIT, COVERED SHOES?" (looks down at slippers) · "WHO HAS THE TICKETS?" (everyone points at each other) · "IS THIS THE RIGHT QUEUE?" (whole group turns around) · "THAT'S MY SONG!" (queue dances to the bass through the door)
 - End: "WHAT DID WE MISS? COMMENT IT"
-- Target slot: Tue 5 Jan 2027, 7:30pm (post-time rotation). Target length 17s: shorter shots because early watch times are short.
+- Outcome: 17s, 720x1280, all lines spelled correctly, face in frame 1. Posted exactly as Joshua sent it, scheduled Mon 28 Dec 7:00pm (his choice of day). Hook text only appears after frame 1, so the cover uses the 1.0s frame. Audio -21.5 dB mean (quieter than our own Reels at about -10 to -11). Next prompt: ask for the hook text to be on screen from the very first frame, and avoid religious dress in club scenes.
 - Result: (fill after posting)
 
 ## Idea bank (unused; strike through when used)
@@ -41,7 +41,8 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 
 ## Rules every prompt must follow
 - Keep all on-screen text between 15% and 75% of the frame height (Instagram covers the top bar and the bottom caption); say this explicitly in the prompt.
-- Ask for loud, punchy music; still normalise loudness after (Dream Render audio comes out around -25 dB).
+- Ask for loud, punchy music (Dream Render audio has come out quiet, -21 to -25 dB).
+- Never modify a Dream Render video (Joshua, 24 Dec 2026): no recut, zoom, upscale, audio change or label. Post the exact file he sends, set isAiGenerated true in Buffer, and put every disclaimer in the caption. If something looks wrong, tell him instead of editing.
 - 9:16, 15–25s, hook text on frame 1 with a face in shot, shots about 3s each, hard cuts on the beat, big centred text (never at the top or bottom edge).
 - Adults clearly 25+, a mixed Singapore crowd, smart-casual, warm and fun.
 - No real venues, logos, brands, celebrities or real DJs; no venue rankings. Drinks and alcohol are fine shown responsibly (14 Dec 2026, Joshua); never smoking, drugs, or anything messy, unsafe or drunk-looking.
