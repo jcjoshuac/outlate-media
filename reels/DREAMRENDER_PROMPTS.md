@@ -43,7 +43,7 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Hook: "EVERY FRIEND'S REPLY TO 'OUT TONIGHT?'"
 - Beats: "ALREADY DRESSED" · "WHO ELSE IS GOING?" · "MAYBE" (coin flip) · "CAN'T, EARLY MORNING" (sparkly jacket over pyjamas) · "READ. NO REPLY." (noodles)
 - End: "SEND THIS TO YOUR GROUP CHAT" (first prompt to ask for shares)
-- Outcome: (fill when the video comes back)
+- Outcome: 20s, 720x1280, all text spelled correctly, hook text and face on frame 1, exact cuts asked for (2s then 3s each), same six faces in the payoff, no extra end card. Posted exactly as sent, scheduled Mon 4 Jan 2027 7:30pm (his choice of day). Audio -22.6 dB mean, quiet again despite asking for loud. Text starts about 6-7% down the frame despite asking for one fifth: wording alone does not fix placement.
 - Result: (fill after posting)
 
 ```
