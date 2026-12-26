@@ -38,9 +38,36 @@ After each video posts, fill in its result from reels/LEARNINGS.md.
 - Outcome: 20s, 720x1280, same face throughout, all text spelled correctly, hook text on frame 1 (lesson worked). Posted exactly as sent, scheduled Sat 2 Jan 2027 6:30pm (his choice of day). Audio -20.5 dB mean, quiet again. Text sits at about 6-24% of frame height, higher than the 15% asked for: next time say "text starts one fifth of the way down the frame". It added its own end card ("Out Late / Comment 1 or 10").
 - Result: (fill after posting)
 
+### #5 — 26 Dec 2026 — "Every friend's reply to 'out tonight?'"
+- Format: group-chat replies, payoff twist where everyone turns up (benchmark: TSL "POV / the things I'd do" relatable humour, 284K; Zouk "me: staying in / the movie:", 91.8K)
+- Hook: "EVERY FRIEND'S REPLY TO 'OUT TONIGHT?'"
+- Beats: "ALREADY DRESSED" · "WHO ELSE IS GOING?" · "MAYBE" (coin flip) · "CAN'T, EARLY MORNING" (sparkly jacket over pyjamas) · "READ. NO REPLY." (noodles)
+- End: "SEND THIS TO YOUR GROUP CHAT" (first prompt to ask for shares)
+- Outcome: (fill when the video comes back)
+- Result: (fill after posting)
+
+```
+A fast, funny 20-second vertical Instagram Reel for a Singapore nightlife guide called Out Late: "Every friend's reply to 'out tonight?'".
+
+Hook (0–2s): close-up of a cheeky Singaporean woman in her late 20s at home, grinning at the camera as she taps send on her phone with a big flourish. She is already moving in the first frame. Big bold on-screen text, fully visible from the very first frame: "EVERY FRIEND'S REPLY TO 'OUT TONIGHT?'".
+
+Then 5 quick shots, 3 seconds each, hard cuts on the beat. Each shot is a different friend in a different home or office, reacting to their phone. Each has big on-screen text in bold white caps with one lime-green word:
+1. "ALREADY DRESSED" (lime word: ALREADY): a man in a sharp jacket and polished shoes sits bolt upright on his sofa, then springs to his feet the instant his phone buzzes.
+2. "WHO ELSE IS GOING?" (lime word: WHO): a woman at her office desk slowly peeks over her laptop with suspicious, narrowed eyes.
+3. "MAYBE" (lime word: MAYBE): a man on his bed flips a coin, looks at the result, frowns and flips it again.
+4. "CAN'T, EARLY MORNING" (lime word: CAN'T): a woman in pyjamas shakes her head firmly while already pulling a sparkly jacket on over them.
+5. "READ. NO REPLY." (lime word: READ): a man glances at his buzzing phone, turns it face down on the table and calmly goes back to his bowl of noodles.
+
+End (last 3s): all six friends, the same faces as before, squeezed together on a neon-lit Singapore street at night, laughing and dancing. The noodle man is still holding his bowl and the pyjama woman still has her pyjamas under the sparkly jacket. Big on-screen text: "SEND THIS TO YOUR GROUP CHAT". Smaller text below: "@outlate.sg". This is the final shot; do not add any other end card.
+
+Style: cinematic, warm and fun, a modern Singapore city at night, a mixed crowd, everyone clearly adults in their late 20s to 30s, dressed smart casual apart from the pyjamas joke. Colour palette: deep charcoal blacks with neon lime-green and orange accents. Upbeat original electronic dance music at about 124 BPM, loud and punchy at full volume from the first second, with cuts landing on the beat. On-screen text is large and centred. It starts one fifth of the way down the frame and stays above the bottom quarter, never at the very top or bottom edges, and never covers a face. Phone screens are never readable.
+
+Avoid: religious clothing or symbols on anyone (no hijabs, turbans or visible crosses), real club names, real venue interiors, real messaging apps or app logos, logos or brand names on clothes or signs, recognisable celebrities or real DJs, smoking, drugs, anyone who looks under 21, and anything messy, unsafe or drunk-looking. (Drinks in hand are fine, shown responsibly.)
+```
+
 ## Idea bank (unused; strike through when used)
 - ~~Things you only hear in the club queue in SG~~ (used as #3, 24 Dec 2026)
-- How each friend replies in the group chat when someone says "out tonight?"
+- ~~How each friend replies in the group chat when someone says "out tonight?"~~ (used as #5, 26 Dec 2026)
 - Your music taste as a night out (EDM fan vs techno head vs throwback lover vs hip-hop head)
 - The 6 stages of getting ready for a Saturday night
 - Every SG night out ends with one of these suppers (prata, McDonald's, bak kut teh, Hokkien mee)
