@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css"></head>
+<body style="margin:0;background:#141414"><canvas id="c" width="1080" height="1920" style="display:block"></canvas>
+<script src="brand.js"></script>
+<script>
+// FORMAT: "Tear-off calendar" — one page per date rips off on the beat, a mini month grid tracks where we are, last frame is a screenshot list. In date order, not a ranking.
+// CFG: month, first (0=Mon weekday of the 1st), ndays, hook [l1,l2], hook_sub, days [{d,wd,beats,ev:[[name,sub,badge?]],big?,tag?}], outro, outro_sub, list [[wd,d,line1,line2]]
+const B=60/BPM, HB=CFG.hook_beats||4, D=CFG.days, ST=[]; let acc=HB; for(const q of D){ ST.push(acc*B); acc+=q.beats; } const OUT=acc*B, HAS=new Set(D.map(q=>q.d));
+const SX=80, SY=372, SW=920, SH=800;
+function grid(X,Y,W,rh,fs,cur,t){ const cw=W/7; for(let n=1;n<=CFG.ndays;n++){ const k=CFG.first+n-1, c=k%7, r=Math.floor(k/7), cx=X+c*cw+cw/2, cy=Y+r*rh+rh/2; const on=n===cur, has=HAS.has(n);
+    if(has||on){ const g=on?6*pulseAt(t):0; rrect(X+c*cw+5-g/2,Y+r*rh+4-g/2,cw-10+g,rh-8+g,10); x.fillStyle=on?C.orange:C.lime; x.fill(); }
+    txt(String(n),cx,cy+fs*.36,`700 ${fs}px Plex`,has||on?C.carbon:'#77736b','center'); } }
+function sheet(q,lt){ // drawn at SX,SY
+  const big=q.big; rrect(SX,SY,SW,SH,26); x.fillStyle=big?C.orange:C.bone; x.fill();
+  x.save(); rrect(SX,SY,SW,SH,26); x.clip(); x.fillStyle=big?C.carbon:C.lime; x.fillRect(SX,SY,SW,92); x.restore();
+  txt(CFG.month,SX+44,SY+62,'700 38px Plex',big?C.orange:C.carbon); txt(q.tag||'',SX+SW-44,SY+62,'700 34px Plex',big?C.orange:C.carbon,'right');
+  for(const h of [250,460,670]){ x.fillStyle=C.carbon; x.beginPath(); x.arc(SX+h,SY-2,16,0,7); x.fill(); }
+  if(big){ txt(q.wd,SX+44,SY+218,'104px AB',C.carbon); txt(String(q.d),SX+SW-44,SY+232,'150px AB',C.carbon,'right');
+    q.ev.forEach((v,i)=>{ const a=lt-(i*.8)*B; if(a<0) return; const s=30*(1-ease(a/.14)), y=SY+318+i*82; x.fillStyle='rgba(20,20,20,.28)'; x.fillRect(SX+44,y-54,SW-88,3); const f=fit(v[0],46,560,'AB'); txt(v[0],SX+44+s,y+4,`${f}px AB`,C.carbon); const g=fit(v[1],34,250,'Archivo','800'); txt(v[1],SX+SW-44,y+3,`800 ${g}px Archivo`,C.carbon,'right'); });
+    return; }
+  txt(q.wd,SX+44,SY+250,'150px AB',C.carbon); txt(String(q.d),SX+SW-40,SY+352,'330px AB',C.carbon,'right');
+  const one=q.ev.length===1; let y=SY+(one?510:q.ev[0][2]?438:455);
+  q.ev.forEach((v,i)=>{ const s=36*(1-ease((lt-i*.12)/.18)); if(!one||i){ x.fillStyle='rgba(20,20,20,.18)'; x.fillRect(SX+44,y-64,SW-88,3); }
+    if(v[2]){ x.font='700 32px Plex'; const w=x.measureText(v[2]).width+36; x.fillStyle=C.orange; x.fillRect(SX+44,y-44,w,52); txt(v[2],SX+62,y-7,'700 32px Plex',C.carbon); y+=68; }
+    const f=fit(v[0],one?104:78,SW-88,'AB'); txt(v[0],SX+44+s,y+24,`${f}px AB`,C.carbon); const g=fit(v[1],40,SW-88,'Archivo','700'); txt(v[1],SX+44+s,y+(one?98:q.ev[0][2]?74:82),`700 ${g}px Archivo`,'#4a4640'); y+=v[2]?172:182; }); }
+function draw(t){ x.globalAlpha=1; x.fillStyle=C.carbon; x.fillRect(0,0,1080,1920); header();
+  if(t<HB*B){ bigTitle(CFG.hook,1,470,150,142); const f=fit(CFG.hook_sub,40,920,'Plex','700'); txt(CFG.hook_sub,80,690,`700 ${f}px Plex`,C.orange);
+    ['M','T','W','T','F','S','S'].forEach((s,i)=>txt(s,80+(i+.5)*920/7,790,'700 34px Plex',C.muted,'center'));
+    const i=Math.floor(t/(B/2.25))%D.length; grid(80,820,920,132,54,D[i].d,t); return; }
+  if(t>=OUT){ const lt=t-OUT; bigTitle(CFG.outro,lt,430,104,104); const L=CFG.list, rh=(1500-590)/L.length;
+    L.forEach((r,i)=>{ const Y=590+i*rh; x.fillStyle=C.line; x.fillRect(80,Y,920,3); const hot=r[4]; if(hot){ x.fillStyle=C.orange; x.fillRect(80,Y,920,rh); }
+      txt(r[0],hot?96:80,Y+rh/2+11,'700 32px Plex',hot?C.carbon:C.lime); txt(String(r[1]),hot?176:166,Y+rh/2+17,'48px AB',hot?C.carbon:C.bone);
+      const X=272, w=hot?712:728; let f=fit(r[2],36,w,'AB'); txt(r[2],X,Y+rh/2+(r[3]?-5:12),`${f}px AB`,hot?C.carbon:C.bone); if(r[3]){ f=fit(r[3],hot?30:29,w,'Archivo','700'); txt(r[3],X,Y+rh/2+34,`700 ${f}px Archivo`,hot?C.carbon:C.soft); } });
+    txt(CFG.outro_sub,540,1556,'700 38px Plex',C.orange,'center'); return; }
+  let i=0; while(i<D.length-1&&t>=ST[i+1]) i++; const lt=t-ST[i];
+  sheet(D[i],lt+(D[i].big?.02:0));
+  const p=lt/.3; if(p<1&&i>0){ x.save(); x.translate(SX,SY); x.rotate(-.5*easeIO(p)); x.translate(-SX,-SY-1500*easeIO(p)*p); sheet(D[i-1],99); x.restore(); header(); }
+  grid(150,1215,780,66,32,D[i].d,t); }
+function events(){ const e=[{t:0,kind:'hit'}]; for(let k=1;k<9;k++) e.push({t:k*B/2.25,kind:'tick'}); D.forEach((q,i)=>{ e.push({t:ST[i],kind:'whoosh'}); if(q.big){ e.push({t:ST[i],kind:'hit'}); q.ev.forEach((_,j)=>e.push({t:ST[i]+j*.8*B,kind:'pop'})); } else e.push({t:ST[i]+.12,kind:'pop'}); }); e.push({t:OUT,kind:'hit'}); return e; }
+window.ready = fontsReady().then(()=>{ draw(0); return true; });
+</script></body></html>

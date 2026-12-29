@@ -1,0 +1,227 @@
+{
+ "format": "calendar",
+ "duration": 20.95,
+ "bpm": 126,
+ "month": "JANUARY 2027",
+ "first": 4,
+ "ndays": 31,
+ "hook": [
+  "JANUARY'S",
+  "*BIG NIGHTS.*"
+ ],
+ "hook_sub": "9 DATES. FIND YOURS.",
+ "days": [
+  {
+   "d": 8,
+   "wd": "FRI",
+   "beats": 4,
+   "ev": [
+    [
+     "BEN NICKY",
+     "Marquee · hard techno & hardstyle",
+     "DJ MAG TOP 100 · NO. 66"
+    ],
+    [
+     "OPEN DECKS // 003",
+     "SZN Parking · 4Saken @ Phil Studio"
+    ]
+   ]
+  },
+  {
+   "d": 9,
+   "wd": "SAT",
+   "beats": 3,
+   "ev": [
+    [
+     "HIROKO YAMAMURA",
+     "RASA · Organik takeover, techno"
+    ],
+    [
+     "HOUSE PARTY",
+     "Exit Reality · early day party"
+    ]
+   ]
+  },
+  {
+   "d": 15,
+   "wd": "FRI",
+   "beats": 3,
+   "ev": [
+    [
+     "MAMBO JAMBO",
+     "Zouk · retro sing-alongs"
+    ],
+    [
+     "TRANCY",
+     "GIVE. at MDLR · trance & hard house"
+    ]
+   ]
+  },
+  {
+   "d": 16,
+   "wd": "SAT",
+   "beats": 3,
+   "ev": [
+    [
+     "DA TWEEKAZ",
+     "Marquee · hardstyle"
+    ]
+   ]
+  },
+  {
+   "d": 17,
+   "wd": "SUN",
+   "beats": 3,
+   "ev": [
+    [
+     "PANJABI HIT SQUAD",
+     "RASA · UKG meets Punjabi folk"
+    ]
+   ]
+  },
+  {
+   "d": 22,
+   "wd": "FRI",
+   "beats": 3,
+   "ev": [
+    [
+     "VIKKSTAR",
+     "Marquee · his first set there"
+    ]
+   ]
+  },
+  {
+   "d": 23,
+   "wd": "SAT",
+   "beats": 3,
+   "ev": [
+    [
+     "OH-K!",
+     "Marquee · K-pop & pop"
+    ],
+    [
+     "OPPIDAN + ENNIO",
+     "RASA · UK garage & more"
+    ]
+   ]
+  },
+  {
+   "d": 29,
+   "wd": "FRI",
+   "beats": 7,
+   "ev": [
+    [
+     "KLOCK + LIEBING",
+     "RASA"
+    ],
+    [
+     "ONLYNUMBERS",
+     "MARQUEE"
+    ],
+    [
+     "PHUTURE NOIZE",
+     "MDLR"
+    ],
+    [
+     "SAM PAGANINI",
+     "THUGSHOP"
+    ],
+    [
+     "SIN CITY",
+     "ZOUK"
+    ],
+    [
+     "SVEN VÄTH",
+     "CÉ LA VI"
+    ]
+   ],
+   "big": true,
+   "tag": "6 PARTIES. 1 NIGHT."
+  },
+  {
+   "d": 30,
+   "wd": "SAT",
+   "beats": 3,
+   "ev": [
+    [
+     "ASTROLAB",
+     "Marquee · progressive & big room"
+    ]
+   ]
+  }
+ ],
+ "outro": [
+  "SCREENSHOT",
+  "*THIS.*"
+ ],
+ "outro_sub": "COMMENT YOUR DATE",
+ "list": [
+  [
+   "FRI",
+   8,
+   "BEN NICKY · OPEN DECKS",
+   "Marquee · SZN Parking"
+  ],
+  [
+   "SAT",
+   9,
+   "HIROKO YAMAMURA · HOUSE PARTY",
+   "RASA · Exit Reality"
+  ],
+  [
+   "FRI",
+   15,
+   "MAMBO JAMBO · TRANCY",
+   "Zouk · MDLR"
+  ],
+  [
+   "SAT",
+   16,
+   "DA TWEEKAZ",
+   "Marquee"
+  ],
+  [
+   "SUN",
+   17,
+   "PANJABI HIT SQUAD",
+   "RASA"
+  ],
+  [
+   "FRI",
+   22,
+   "VIKKSTAR",
+   "Marquee"
+  ],
+  [
+   "SAT",
+   23,
+   "OH-K! · OPPIDAN + ENNIO",
+   "Marquee · RASA"
+  ],
+  [
+   "FRI",
+   29,
+   "SIX PARTIES, ONE NIGHT",
+   "Klock + Liebing · Onlynumbers · Noize · Paganini · Sin City · Väth",
+   true
+  ],
+  [
+   "SAT",
+   30,
+   "ASTROLAB",
+   "Marquee"
+  ]
+ ],
+ "preview_times": [
+  0.03,
+  3.3333333333333335,
+  3.866666666666667,
+  4.761904761904762,
+  6.190476190476191,
+  7.619047619047619,
+  11.904761904761905,
+  15.619047619047617,
+  16.666666666666668,
+  19.952380952380953
+ ]
+}

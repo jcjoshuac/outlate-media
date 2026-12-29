@@ -70,3 +70,14 @@ Analysis plan: per post record time, day, format (Reel/carousel), reach, views, 
 Never put label or disclaimer lines on a Reel or video: no "18+", "Not sponsored", "AI-generated", "Guide only" or "Info as of". They all go in the caption, in full. Instagram adds its own AI label when isAiGenerated is true. The footer option was removed from reels/formats/brand.js. Carousels keep their footer and end card.
 
 - 22 Dec 2026: Joshua deleted the "5 people" Reel posted Tue 22 Dec 7:00pm (it had an on-video label). Reposted without the label Wed 23 Dec 7:00pm. For post-time test #2, ignore the deleted post and count the Wed 23 repost.
+
+## Check-in, 29 Dec 2026 (Buffer metrics; small numbers, a lean not a verdict)
+| Post | Type | Reach | Views | Avg watch |
+|---|---|---|---|---|
+| Christmas wheel (Thu 24 Dec 6:30pm) | event Reel | 36 | 51 | 4.5s |
+| Merry Christmas (Fri 25 Dec 7:00pm) | greeting Reel | 11 | 17 | 4.3s |
+| NYE tips (Sat 26 Dec 7:30pm) | utility Reel | 86 | 93 | 2.7s |
+| Count down to 2027 (Sun 27 Dec 6:30pm) | event Reel | 34 | 44 | 5.5s |
+| 5 people (Wed 23 Dec 7:00pm) | Dream Render | 11 | 22 | 8.2s |
+| Queue at 11pm (Mon 28 Dec 7:00pm, read ~4h after) | Dream Render | 13 | 19 | 6.5s |
+Read: utility and event Reels reach more people; Dream Render sketches hold attention longer. New format `calendar` (tear-off month calendar) built for Sun 3 Jan at Joshua's request. Unused idea: 2027 long weekends (dates confirmed on MOM).

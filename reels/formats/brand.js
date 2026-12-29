@@ -31,4 +31,4 @@ function bigTitle(lines, lt, y0=478, size=124, step=126){
 function wrap(s, maxW, font){ x.font=font; const w=s.split(' '); const out=[]; let cur='';
   for (const word of w){ const tt=cur?cur+' '+word:word; if (x.measureText(tt).width>maxW && cur){ out.push(cur); cur=word; } else cur=tt; } if (cur) out.push(cur); return out; }
 function rrect(X,Y,W,H,r){ x.beginPath(); x.moveTo(X+r,Y); x.arcTo(X+W,Y,X+W,Y+H,r); x.arcTo(X+W,Y+H,X,Y+H,r); x.arcTo(X,Y+H,X,Y,r); x.arcTo(X,Y,X+W,Y,r); x.closePath(); }
-function fontsReady(){ return Promise.all(['34px AB','800 30px Archivo','600 30px Archivo','700 30px Plex','500 30px Plex'].map(f=>document.fonts.load(f))); }
+function fontsReady(){ return Promise.all(['34px AB','800 30px Archivo','600 30px Archivo','700 30px Archivo','700 30px Plex','500 30px Plex'].map(f=>document.fonts.load(f))); }
