@@ -71,7 +71,7 @@ Avoid: religious clothing or symbols on anyone (no hijabs, turbans or visible cr
 - Your music taste as a night out (EDM fan vs techno head vs throwback lover vs hip-hop head)
 - The 6 stages of getting ready for a Saturday night
 - Every SG night out ends with one of these suppers (prata, McDonald's, bak kut teh, Hokkien mee)
-- Dress code check: outfits that work for a smart-casual club night (dos only, no shaming)
+- ~~Dress code check: outfits that work for a smart-casual club night~~ (made as our own Reel for 6 Jan 2027)
 - ~~Rate the night: first time at the club vs tenth time~~ (used as #4, 24 Dec 2026)
 - Night out in SG, but every scene is a different decade (70s disco to 2020s)
 

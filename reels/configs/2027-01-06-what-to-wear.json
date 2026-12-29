@@ -1,0 +1,366 @@
+{
+ "format": "outfits",
+ "duration": 20.81,
+ "bpm": 124,
+ "per": 6,
+ "hook": [
+  "WHAT DO I",
+  "*WEAR?*"
+ ],
+ "hook_sub": "5 SG CLUBS. DRESS CODES + OUTFIT IDEAS.",
+ "venues": [
+  {
+   "name": "MARQUEE",
+   "tag": "SMART CASUAL, STYLISH, CLUBBY",
+   "looks": [
+    {
+     "bg": "#F2EFE8",
+     "items": [
+      [
+       "shirt",
+       "#D4FF3A",
+       "#ffffff"
+      ],
+      [
+       "trousers",
+       "#2a2a2a",
+       "#8f8a80"
+      ],
+      [
+       "sneakers",
+       "#ffffff",
+       "#FF6A2B"
+      ]
+     ],
+     "label": [
+      "Statement shirt, dark",
+      "trousers, clean sneakers"
+     ]
+    },
+    {
+     "bg": "#D4FF3A",
+     "items": [
+      [
+       "dress",
+       "#2a2a2a",
+       "#FF6A2B"
+      ],
+      [
+       "boots",
+       "#FF6A2B",
+       "#2a2a2a"
+      ]
+     ],
+     "label": [
+      "Party dress +",
+      "ankle boots"
+     ]
+    }
+   ],
+   "skip": [
+    "Shorts, joggers, singlets,",
+    "flip-flops, sandals"
+   ]
+  },
+  {
+   "name": "ZOUK + PHUTURE",
+   "tag": "COVERED SHOES A MUST. SHORTS ARE OK.",
+   "looks": [
+    {
+     "bg": "#FF6A2B",
+     "items": [
+      [
+       "tee",
+       "#F2EFE8",
+       "#2a2a2a"
+      ],
+      [
+       "shorts",
+       "#2a2a2a",
+       "#8f8a80"
+      ],
+      [
+       "sneakers",
+       "#D4FF3A",
+       "#ffffff"
+      ]
+     ],
+     "label": [
+      "Graphic tee, shorts,",
+      "sneakers"
+     ]
+    },
+    {
+     "bg": "#F2EFE8",
+     "items": [
+      [
+       "longtee",
+       "#FF6A2B",
+       "#2a2a2a"
+      ],
+      [
+       "cargo",
+       "#8f8a80",
+       "#F2EFE8"
+      ],
+      [
+       "boots",
+       "#2a2a2a",
+       "#D4FF3A"
+      ]
+     ],
+     "label": [
+      "Long-sleeve top,",
+      "cargos, chunky boots"
+     ]
+    }
+   ],
+   "skip": [
+    "Singlets, tank tops, torn tops,",
+    "offensive prints, slippers, sandals"
+   ]
+  },
+  {
+   "name": "CAPITAL",
+   "tag": "SMART DRESS CODE",
+   "looks": [
+    {
+     "bg": "#D4FF3A",
+     "items": [
+      [
+       "jacket",
+       "#2a2a2a",
+       "#F2EFE8"
+      ],
+      [
+       "trousers",
+       "#8f8a80",
+       "#F2EFE8"
+      ],
+      [
+       "loafers",
+       "#FF6A2B",
+       "#2a2a2a"
+      ]
+     ],
+     "label": [
+      "Light blazer, tailored",
+      "trousers, loafers"
+     ]
+    },
+    {
+     "bg": "#F2EFE8",
+     "items": [
+      [
+       "satin",
+       "#FF6A2B",
+       "#F2EFE8"
+      ],
+      [
+       "wide",
+       "#2a2a2a",
+       "#8f8a80"
+      ],
+      [
+       "boots",
+       "#D4FF3A",
+       "#2a2a2a"
+      ]
+     ],
+     "label": [
+      "Satin top, wide-leg",
+      "trousers, ankle boots"
+     ]
+    }
+   ],
+   "skip": [
+    "Shorts and slippers"
+   ]
+  },
+  {
+   "name": "CÉ LA VI",
+   "tag": "CLUB LOUNGE · WED–SAT, FROM 10PM",
+   "looks": [
+    {
+     "bg": "#F2EFE8",
+     "items": [
+      [
+       "shirt",
+       "#ffffff",
+       "#D4FF3A"
+      ],
+      [
+       "trousers",
+       "#FF6A2B",
+       "#2a2a2a"
+      ],
+      [
+       "loafers",
+       "#2a2a2a",
+       "#D4FF3A"
+      ]
+     ],
+     "label": [
+      "Linen shirt, long",
+      "trousers, loafers"
+     ]
+    },
+    {
+     "bg": "#FF6A2B",
+     "items": [
+      [
+       "dress",
+       "#F2EFE8",
+       "#D4FF3A"
+      ],
+      [
+       "boots",
+       "#2a2a2a",
+       "#F2EFE8"
+      ]
+     ],
+     "label": [
+      "Dressy midi +",
+      "closed-toe boots"
+     ]
+    }
+   ],
+   "skip": [
+    "Slippers, sandals, activewear,",
+    "singlets. Men: no shorts"
+   ]
+  },
+  {
+   "name": "RASA",
+   "tag": "EXPRESS YOURSELF + COVERED SHOES",
+   "looks": [
+    {
+     "bg": "#D4FF3A",
+     "items": [
+      [
+       "longtee",
+       "#2a2a2a",
+       "#D4FF3A"
+      ],
+      [
+       "cargo",
+       "#2a2a2a",
+       "#8f8a80"
+      ],
+      [
+       "boots",
+       "#2a2a2a",
+       "#8f8a80"
+      ]
+     ],
+     "label": [
+      "All black, boots,",
+      "ready to dance"
+     ]
+    },
+    {
+     "bg": "#FF6A2B",
+     "items": [
+      [
+       "tee",
+       "#D4FF3A",
+       "#2a2a2a"
+      ],
+      [
+       "wide",
+       "#F2EFE8",
+       "#2a2a2a"
+      ],
+      [
+       "sneakers",
+       "#2a2a2a",
+       "#ffffff"
+      ]
+     ],
+     "label": [
+      "Your loudest tee,",
+      "baggy pants, sneakers"
+     ]
+    }
+   ],
+   "skip": [
+    "Covered footwear, for safety"
+   ],
+   "ok": true
+  }
+ ],
+ "outro": [
+  "SCREENSHOT",
+  "*THIS.*"
+ ],
+ "outro_sub": "WHICH LOOK ARE YOU? COMMENT IT",
+ "list": [
+  [
+   "MARQUEE",
+   "Statement shirt + dark trousers, or a party dress + boots",
+   "No shorts, joggers, singlets, flip-flops or sandals"
+  ],
+  [
+   "ZOUK + PHUTURE",
+   "Graphic tee + shorts, or cargos. Covered shoes",
+   "No singlets, tank tops, torn tops, slippers or sandals"
+  ],
+  [
+   "CAPITAL",
+   "Light blazer + trousers, or a satin top + wide-legs",
+   "No shorts or slippers"
+  ],
+  [
+   "CÉ LA VI CLUB LOUNGE",
+   "Linen shirt + long trousers, or a dressy midi",
+   "No slippers, sandals, activewear. Men: no shorts, Wed–Sat 10pm on"
+  ],
+  [
+   "RASA",
+   "Whatever feels like you. Covered shoes",
+   "Door team has the final say"
+  ]
+ ],
+ "music": {
+  "key_roots": [
+   49.0,
+   58.27,
+   65.41,
+   43.65
+  ],
+  "chords": [
+   [
+    196,
+    233.08,
+    293.66
+   ],
+   [
+    233.08,
+    293.66,
+    349.23
+   ],
+   [
+    261.63,
+    311.13,
+    392
+   ],
+   [
+    174.61,
+    220,
+    261.63
+   ]
+  ]
+ },
+ "preview_times": [
+  0.03,
+  1.2580645161290323,
+  2.274193548387097,
+  4.596774193548387,
+  7.5,
+  10.403225806451612,
+  13.306451612903226,
+  16.20967741935484,
+  17.419354838709676,
+  20.306451612903224
+ ]
+}
