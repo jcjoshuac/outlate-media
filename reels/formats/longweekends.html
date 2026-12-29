@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css"></head>
+<body style="margin:0;background:#141414"><canvas id="c" width="1080" height="1920" style="display:block"></canvas>
+<script src="brand.js"></script>
+<script>
+// FORMAT: "Day tiles" — each break is a set of big day tiles that pop in on the beat (lime = public holiday, bone = weekend, orange = leave). Last frame is a screenshot list.
+// CFG: hook, hook_sub, lit [month indexes], cards [{k,title,month,beats,days:[[wd,d,type]],foot,sub,hack?}], outro, outro_sub, list [[dates,name,days,hack?]]
+const B=60/BPM, HB=4, D=CFG.cards, ST=[]; let acc=HB; for(const q of D){ ST.push(acc*B); acc+=q.beats; } const OUT=acc*B;
+const COL={ph:C.lime,we:C.bone,lv:C.orange}, TAG={ph:'HOLIDAY',we:'WEEKEND',lv:'LEAVE'}, MO=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+function tile(X,Y,W,H,d,s){ if(s<=0) return; x.save(); x.translate(X+W/2,Y+H/2); x.scale(s,s); x.translate(-W/2,-H/2); rrect(0,0,W,H,22); x.fillStyle=COL[d[2]]; x.fill();
+  txt(d[0],W/2,H*.2+8,`${Math.round(Math.min(W*.19,H*.17))}px AB`,C.carbon,'center'); let f=Math.round(Math.min(W*.6,H*.55)); txt(String(d[1]),W/2,H*.5+f*.36+(H*.02),`${f}px AB`,C.carbon,'center');
+  txt(TAG[d[2]],W/2,H*.93-4,`700 ${Math.round(Math.min(34,H*.12))}px Plex`,C.carbon,'center'); x.restore(); }
+function pop(lt){ if(lt<=0) return 0; const p=Math.min(1,lt/.22); return p<1?1.12*ease(p)*(1-.1*p)+.0:1; }
+function draw(t){ x.globalAlpha=1; x.fillStyle=C.carbon; x.fillRect(0,0,1080,1920); header();
+  if(t<HB*B){ bigTitle(CFG.hook,1,470,140,134); const f=fit(CFG.hook_sub,40,920,'Plex','700'); txt(CFG.hook_sub,80,680,`700 ${f}px Plex`,C.orange);
+    MO.forEach((m,i)=>{ const X=80+(i%3)*312, Y=750+Math.floor(i/3)*190, on=CFG.lit.includes(i), g=on?8*pulseAt(t+(i%2)*B/2):0; rrect(X-g/2,Y-g/2,296+g,174+g,20); x.fillStyle=on?C.lime:'#222'; x.fill(); txt(m,X+148,Y+110,'66px AB',on?C.carbon:'#5b5852','center'); }); return; }
+  if(t>=OUT){ const lt=t-OUT; bigTitle(CFG.outro,lt,440,112,112); const L=CFG.list, Y0=620, rh=138; L.forEach((r,i)=>{ const Y=Y0+i*rh, h=r[3]; rrect(80,Y,920,rh-14,18); x.fillStyle=h?'#242424':C.lime; x.fill(); const c1=h?C.bone:C.carbon, c2=h?C.soft:'#33390f';
+      let f=fit(r[0],46,640,'AB'); txt(r[0],112,Y+56,`${f}px AB`,c1); f=fit(r[1],32,650,'Archivo','700'); txt(r[1],112,Y+100,`700 ${f}px Archivo`,c2); txt(r[2],968,Y+72,'46px AB',h?C.orange:C.carbon,'right'); txt('DAYS',968,Y+104,'700 26px Plex',h?C.orange:C.carbon,'right'); });
+    txt(CFG.outro_sub,540,Y0+L.length*rh+56,'700 38px Plex',C.orange,'center'); return; }
+  let i=0; while(i<D.length-1&&t>=ST[i+1]) i++; const q=D[i], lt=t-ST[i], sl=50*(1-ease(lt/.2));
+  x.font='700 34px Plex'; const w=x.measureText(q.k).width+36; x.fillStyle=q.hack?C.orange:C.lime; x.fillRect(80,388,w,56); txt(q.k,98,428,'700 34px Plex',C.carbon); txt(q.month,1000,428,'700 34px Plex',C.muted,'right');
+  const f=fit(q.title,104,920,'AB'); txt(q.title,80+sl,556,`${f}px AB`,C.bone);
+  const n=q.days.length, cols=n===4?2:3, rows=Math.ceil(n/cols), G=18, top=610, H=660, W=(920-G*(cols-1))/cols, h=(H-G*(rows-1))/rows, step=n>4?B*.35:B*.5;
+  q.days.forEach((d,j)=>tile(80+(j%cols)*(W+G),top+Math.floor(j/cols)*(h+G),W,h,d,pop(lt-.04-j*step)));
+  const a=lt-.04-n*step+.1; if(a>0){ const s=30*(1-ease(a/.18)); txt(q.foot,80,1392+s,'100px AB',q.hack?C.orange:C.lime); const g=fit(q.sub,40,920,'Archivo','700'); txt(q.sub,80,1456+s,`700 ${g}px Archivo`,C.soft); } }
+function events(){ const e=[{t:0,kind:'hit'}]; D.forEach((q,i)=>{ const n=q.days.length, st=n>4?B*.35:B*.5; e.push({t:ST[i],kind:'whoosh'}); q.days.forEach((_,j)=>e.push({t:ST[i]+.04+j*st,kind:'pop'})); e.push({t:ST[i]+n*st,kind:'hit'}); }); e.push({t:OUT,kind:'hit'}); return e; }
+window.ready = fontsReady().then(()=>{ draw(0); return true; });
+</script></body></html>

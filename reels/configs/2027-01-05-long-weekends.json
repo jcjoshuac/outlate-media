@@ -1,0 +1,286 @@
+{
+ "format": "longweekends",
+ "duration": 19.67,
+ "bpm": 122,
+ "hook": [
+  "4 LONG",
+  "*WEEKENDS LEFT*"
+ ],
+ "hook_sub": "2027, SORTED. SAVE THIS.",
+ "lit": [
+  1,
+  2,
+  4,
+  7
+ ],
+ "cards": [
+  {
+   "k": "1 OF 4",
+   "title": "CHINESE NEW YEAR",
+   "month": "FEB 2027",
+   "beats": 4,
+   "days": [
+    [
+     "SAT",
+     6,
+     "ph"
+    ],
+    [
+     "SUN",
+     7,
+     "ph"
+    ],
+    [
+     "MON",
+     8,
+     "ph"
+    ]
+   ],
+   "foot": "3 DAYS OFF",
+   "sub": "No leave needed"
+  },
+  {
+   "k": "2 OF 4",
+   "title": "GOOD FRIDAY",
+   "month": "MAR 2027",
+   "beats": 4,
+   "days": [
+    [
+     "FRI",
+     26,
+     "ph"
+    ],
+    [
+     "SAT",
+     27,
+     "we"
+    ],
+    [
+     "SUN",
+     28,
+     "we"
+    ]
+   ],
+   "foot": "3 DAYS OFF",
+   "sub": "No leave needed"
+  },
+  {
+   "k": "3 OF 4",
+   "title": "HARI RAYA HAJI",
+   "month": "MAY 2027",
+   "beats": 4,
+   "days": [
+    [
+     "SAT",
+     15,
+     "we"
+    ],
+    [
+     "SUN",
+     16,
+     "we"
+    ],
+    [
+     "MON",
+     17,
+     "ph"
+    ]
+   ],
+   "foot": "3 DAYS OFF",
+   "sub": "No leave needed. But wait…"
+  },
+  {
+   "k": "LEAVE HACK",
+   "title": "ADD VESAK DAY",
+   "month": "MAY 2027",
+   "beats": 7,
+   "days": [
+    [
+     "SAT",
+     15,
+     "we"
+    ],
+    [
+     "SUN",
+     16,
+     "we"
+    ],
+    [
+     "MON",
+     17,
+     "ph"
+    ],
+    [
+     "TUE",
+     18,
+     "lv"
+    ],
+    [
+     "WED",
+     19,
+     "lv"
+    ],
+    [
+     "THU",
+     20,
+     "ph"
+    ],
+    [
+     "FRI",
+     21,
+     "lv"
+    ],
+    [
+     "SAT",
+     22,
+     "we"
+    ],
+    [
+     "SUN",
+     23,
+     "we"
+    ]
+   ],
+   "foot": "9 DAYS OFF",
+   "sub": "With just 3 days of leave",
+   "hack": true
+  },
+  {
+   "k": "4 OF 4",
+   "title": "NATIONAL DAY",
+   "month": "AUG 2027",
+   "beats": 4,
+   "days": [
+    [
+     "SAT",
+     7,
+     "we"
+    ],
+    [
+     "SUN",
+     8,
+     "we"
+    ],
+    [
+     "MON",
+     9,
+     "ph"
+    ]
+   ],
+   "foot": "3 DAYS OFF",
+   "sub": "No leave needed"
+  },
+  {
+   "k": "LEAVE HACK",
+   "title": "DEEPAVALI",
+   "month": "OCT 2027",
+   "beats": 5,
+   "days": [
+    [
+     "THU",
+     28,
+     "ph"
+    ],
+    [
+     "FRI",
+     29,
+     "lv"
+    ],
+    [
+     "SAT",
+     30,
+     "we"
+    ],
+    [
+     "SUN",
+     31,
+     "we"
+    ]
+   ],
+   "foot": "4 DAYS OFF",
+   "sub": "With 1 day of leave",
+   "hack": true
+  }
+ ],
+ "outro": [
+  "SAVE YOUR",
+  "*2027.*"
+ ],
+ "outro_sub": "SEND THIS TO YOUR GROUP CHAT",
+ "list": [
+  [
+   "6–8 FEB",
+   "Chinese New Year",
+   "3"
+  ],
+  [
+   "26–28 MAR",
+   "Good Friday",
+   "3"
+  ],
+  [
+   "15–17 MAY",
+   "Hari Raya Haji",
+   "3"
+  ],
+  [
+   "15–23 MAY",
+   "+ Vesak Day, 3 days' leave",
+   "9",
+   true
+  ],
+  [
+   "7–9 AUG",
+   "National Day",
+   "3"
+  ],
+  [
+   "28–31 OCT",
+   "Deepavali, 1 day's leave",
+   "4",
+   true
+  ]
+ ],
+ "music": {
+  "key_roots": [
+   65.41,
+   49.0,
+   55.0,
+   43.65
+  ],
+  "chords": [
+   [
+    261.63,
+    329.63,
+    392
+   ],
+   [
+    196,
+    246.94,
+    293.66
+   ],
+   [
+    220,
+    261.63,
+    329.63
+   ],
+   [
+    174.61,
+    220,
+    261.63
+   ]
+  ]
+ },
+ "preview_times": [
+  0.03,
+  2.4098360655737703,
+  3.6885245901639343,
+  5.655737704918033,
+  7.622950819672131,
+  9.098360655737705,
+  11.065573770491802,
+  13.032786885245901,
+  15.491803278688524,
+  18.672131147540984
+ ]
+}
